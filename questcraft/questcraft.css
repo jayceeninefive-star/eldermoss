@@ -731,3 +731,15 @@ dialog.lightbox::backdrop {
   .btn-download, .btn-secondary, .shot-btn, .shot-thumb img { transition: none; }
   .btn-download:hover, .btn-secondary:hover, .shot-btn:hover { transform: none; }
 }
+
+
+/* Login fix notice */
+.login-fix-note {
+  margin: 18px 0 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(62, 224, 143, 0.35);
+  background: rgba(62, 224, 143, 0.08);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}

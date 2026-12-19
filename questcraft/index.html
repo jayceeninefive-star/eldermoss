@@ -62,7 +62,12 @@
           <div class="cta-row">
             <a class="btn-download" href="https://github.com/jayceeninefive-star/eldermoss/releases/download/questcraft-v26.4-b26401-perf1/QuestCraft-26.4-Modern-Home.apk" download="QuestCraft-26.4-Modern-Home.apk">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19.5h16"/></svg>
-              <span>1-Click Download APK (105.3 MB)</span>
+              <span>Download Stable APK (105.3 MB)</span>
+            </a>
+            <a class="btn-experimental" href="https://github.com/jayceeninefive-star/eldermoss/releases/download/questcraft-v26.4-b26401-ultra1/QuestCraft-26.4-Modern-Home-Experimental.apk" download="QuestCraft-26.4-Modern-Home-Experimental.apk">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19.5h16"/></svg>
+              <span>Download Experimental (120.7 MB)</span>
+              <span class="btn-pill-ultra">ULTRA</span>
             </a>
             <a class="btn-secondary" href="/eldermoss/">
               <svg viewBox="0 0 32 32" width="20" height="20" aria-hidden="true">
@@ -76,16 +81,18 @@
 
           <div class="meta-pills">
             <span class="pill"><strong>Version</strong> 26.4 · Build 26401</span>
-            <span class="pill"><strong>File</strong> QuestCraft-26.4-Modern-Home.apk</span>
-            <span class="pill"><strong>Size</strong> 105.3 MB</span>
             <span class="pill"><strong>Package</strong> io.qcxr.preview.mc264</span>
             <span class="pill"><strong>Mode</strong> Dev Mode Sideload</span>
-            <button type="button" class="pill pill-copy" data-copy="217f812b50696c7827ce3b4ff247269510256329e200b410b2ba8d9b715f6799" aria-label="Copy APK SHA-256 checksum">
-              <strong data-copy-label>Copy SHA-256</strong>
+            <button type="button" class="pill pill-copy" data-copy="217f812b50696c7827ce3b4ff247269510256329e200b410b2ba8d9b715f6799" aria-label="Copy Stable APK SHA-256 checksum">
+              <strong data-copy-label>Stable SHA-256</strong>
               <code>217f812b…15f6799</code>
             </button>
+            <button type="button" class="pill pill-copy" data-copy="4cb48cf587ce0e9eca54ec4e92e3ab0c0e221a158f5912c1ed84c87891078e0f" aria-label="Copy Experimental Ultra APK SHA-256 checksum">
+              <strong data-copy-label>Ultra SHA-256</strong>
+              <code>4cb48cf5…1078e0f</code>
+            </button>
           </div>
-          <p class="login-fix-note"><strong>Graphics &amp; performance upgrade (perf1):</strong> Includes all VR launch, Vulkan, and login fixes plus Lithium, FerriteCore, EntityCulling, Alternate Current, LambDynamicLights, 3D Skin Layers, Presence Footsteps, 3 GB low-latency VR G1GC tuning, and crisp 1.0× VR render scale with Fancy graphics. Installs right over fix1–fix5 without losing worlds or sign-in.</p>
+          <p class="login-fix-note"><strong>Stable (perf1) vs Experimental (ultra1):</strong> Stable includes Lithium, FerriteCore, EntityCulling, LambDynamicLights, 3D Skin Layers, Presence Footsteps, and 1.0× VR scale. Experimental Ultra adds Sodium 0.9.4 (Vulkan), Iris 1.12.5 + Miniature Shader (toggle in-game), <a href="https://faithfulpack.net" target="_blank" rel="noopener">Faithful 32×</a>, OpenXR CPU/GPU clock boost, and 1.15× VR scale. Both share the same signing key so you can switch back and forth without losing worlds or sign-in.</p>
         </div>
       </header>
 
@@ -123,6 +130,10 @@
             <div class="code-row">
               <code>adb -d install -r QuestCraft-26.4-Modern-Home.apk</code>
               <button type="button" class="copy-mini" data-copy="adb -d install -r QuestCraft-26.4-Modern-Home.apk">Copy</button>
+            </div>
+            <div class="code-row">
+              <code>adb -d install -r QuestCraft-26.4-Modern-Home-Experimental.apk</code>
+              <button type="button" class="copy-mini" data-copy="adb -d install -r QuestCraft-26.4-Modern-Home-Experimental.apk">Copy</button>
             </div>
             <div class="code-row">
               <code>adb -d shell pm path io.qcxr.preview.mc264</code>

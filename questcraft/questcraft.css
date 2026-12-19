@@ -305,6 +305,52 @@ body {
   box-shadow: 0 20px 42px -12px rgba(56, 189, 248, 0.8), inset 0 1px rgba(255, 255, 255, 0.55);
 }
 
+.btn-experimental {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-height: 62px;
+  padding: .9rem 1.45rem;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.22) 0%, rgba(56, 189, 248, 0.16) 100%);
+  border: 1px solid rgba(167, 139, 250, 0.52);
+  color: #f3e8ff;
+  font-size: 1.02rem;
+  font-weight: 750;
+  letter-spacing: .005em;
+  text-decoration: none;
+  box-shadow: 0 14px 30px -14px rgba(139, 92, 246, 0.55), inset 0 1px rgba(255, 255, 255, 0.18);
+  transition: transform .22s, background .22s, border-color .22s, box-shadow .22s;
+  flex: 1 1 17rem;
+  max-width: 25rem;
+}
+.btn-experimental:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.34) 0%, rgba(56, 189, 248, 0.24) 100%);
+  border-color: rgba(196, 181, 253, 0.8);
+  box-shadow: 0 18px 36px -12px rgba(139, 92, 246, 0.72), inset 0 1px rgba(255, 255, 255, 0.28);
+}
+
+.btn-pill-ultra {
+  display: inline-flex;
+  align-items: center;
+  padding: .22rem .55rem;
+  border-radius: 999px;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #1e1033;
+  background: linear-gradient(135deg, #c4b5fd, #7dd3fc);
+}
+
+.login-fix-note a {
+  color: var(--sky-bright);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .btn-secondary {
   display: inline-flex;
   align-items: center;

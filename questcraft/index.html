@@ -142,7 +142,76 @@
               <code>57091fa0…469c8a52</code>
             </button>
           </div>
-          <p class="login-fix-note"><strong>Stable (perf1) vs Experimental (ultra6):</strong> Stable includes Lithium, FerriteCore, EntityCulling, LambDynamicLights, 3D Skin Layers, Presence Footsteps, and 1.0× VR scale. Experimental Ultra 6 adds <strong>Java 25 Compact Object Headers + 6-core G1GC tuning</strong>, <strong>OpenXR hardware sharpening at 0.88× VR scale</strong> with a steady 72 Hz refresh target, <strong>ImmediatelyFast</strong> &amp; <strong>BadOptimizations</strong>, stutter cleanup (LambDynamicLights fastest, lighter 8-ray Sound Physics, 2-thread Sodium chunk builders), plus a <strong>upgraded Modern Home VR lobby</strong> featuring a one-tap <strong>Smooth · Balanced · Shaders</strong> preset bar, one-tap <strong>Eldermoss</strong> quick-join (<code>play.xkronos.co</code>), blocky Minecraft VR arms, a translucent <strong>VisionOS-style Frosted VR Glass</strong> curved menu with emerald &amp; gold accents, crisp vector icons, alpha-blended lobby glow, closer auto-follow positioning, local-clock sunset/night aurora sky, ambient lobby music with smooth launch fade, subtle Eldermoss banner, and a sleek bottom VR comfort dock — alongside persistent Microsoft auto-login, Sodium 0.9.4 (Vulkan), Iris 1.12.5 + 4 preloaded shaderpacks (OFF by default on Smooth/Balanced, shadowless MakeUp Ultra Fast on Shaders), and <a href="https://faithfulpack.net" target="_blank" rel="noopener">Faithful 32×</a>. Both share the same signing key so you can switch back and forth without losing worlds or sign-in.</p>
+          <p class="login-fix-note build-note">Same signing key for Stable and Experimental — switch anytime without losing worlds or sign-in.</p>
+
+          <details class="update-log" id="update-log">
+            <summary class="update-log-summary">
+              <span class="update-log-title">
+                <svg class="update-log-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5h11l3 3v12H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+                <span>What's New &amp; Update Log</span>
+                <span class="update-log-hint">Ultra 6 · Stable</span>
+              </span>
+              <svg class="update-log-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+
+            <div class="update-log-body">
+              <article class="log-entry log-entry-ultra">
+                <header class="log-head">
+                  <span class="log-badge log-badge-ultra">Ultra 6</span>
+                  <h3 class="log-name">Experimental Ultra 6</h3>
+                  <span class="log-tag log-tag-current">Current</span>
+                </header>
+
+                <div class="log-groups">
+                  <section class="log-group">
+                    <h4 class="log-group-title"><span class="log-dot log-dot-emerald" aria-hidden="true"></span>Performance &amp; Engine</h4>
+                    <ul class="log-list" role="list">
+                      <li>Java 25 Compact Object Headers with 6-core G1GC tuning</li>
+                      <li>Launch crash fix: experimental G1GC flags unlocked, startup memory pre-touch removed</li>
+                      <li>OpenXR hardware sharpening at 0.88× VR scale, steady 72 Hz target</li>
+                      <li>ImmediatelyFast &amp; BadOptimizations</li>
+                      <li>Stutter cleanup: LambDynamicLights fastest, lighter 8-ray Sound Physics, 2-thread Sodium chunk builders</li>
+                    </ul>
+                  </section>
+
+                  <section class="log-group">
+                    <h4 class="log-group-title"><span class="log-dot log-dot-gold" aria-hidden="true"></span>VR Lobby &amp; Frosted Glass UI</h4>
+                    <ul class="log-list" role="list">
+                      <li>Translucent VisionOS-style Frosted VR Glass curved menu with emerald &amp; gold accents</li>
+                      <li>Crisp vector icons on every button, lobby glow blended through the glass</li>
+                      <li>One-tap Smooth · Balanced · Shaders presets</li>
+                      <li>One-tap Eldermoss quick-join (<code>play.xkronos.co</code>)</li>
+                      <li>Blocky Minecraft VR arms and a sleek bottom VR comfort dock</li>
+                      <li>Closer auto-follow menu, local-clock sunset/night aurora sky, subtle Eldermoss banner</li>
+                      <li>Ambient lobby music with a smooth fade into Minecraft</li>
+                    </ul>
+                  </section>
+
+                  <section class="log-group">
+                    <h4 class="log-group-title"><span class="log-dot log-dot-sky" aria-hidden="true"></span>Included Mods &amp; Shaders</h4>
+                    <ul class="log-list" role="list">
+                      <li>Sodium 0.9.4 (Vulkan) with persistent Microsoft auto-login</li>
+                      <li>Iris 1.12.5 + 4 preloaded shaderpacks — off on Smooth/Balanced, shadowless MakeUp Ultra Fast on Shaders</li>
+                      <li><a href="https://faithfulpack.net" target="_blank" rel="noopener">Faithful 32×</a> resource pack</li>
+                    </ul>
+                  </section>
+                </div>
+              </article>
+
+              <article class="log-entry log-entry-stable">
+                <header class="log-head">
+                  <span class="log-badge log-badge-stable">Stable</span>
+                  <h3 class="log-name">Stable</h3>
+                  <span class="log-tag">perf1</span>
+                </header>
+                <ul class="log-list" role="list">
+                  <li>Lithium, FerriteCore, EntityCulling, LambDynamicLights, 3D Skin Layers, and Presence Footsteps</li>
+                  <li>Full 1.0× VR scale at the default render budget</li>
+                  <li>The proven, steady everyday build to fall back to anytime</li>
+                </ul>
+              </article>
+            </div>
+          </details>
         </div>
       </header>
 

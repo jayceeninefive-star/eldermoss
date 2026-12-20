@@ -114,7 +114,7 @@
               <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19.5h16"/></svg>
               <span>Download Stable APK (105.3 MB)</span>
             </a>
-            <a class="btn-experimental" href="https://github.com/jayceeninefive-star/eldermoss/releases/download/questcraft-v26.4-b26401-ultra6/QuestCraft-26.4-Modern-Home-Ultra6.apk" download="QuestCraft-26.4-Modern-Home-Ultra6.apk">
+            <a class="btn-experimental" href="https://github.com/jayceeninefive-star/eldermoss/releases/download/questcraft-v26.4-b26401-ultra7/QuestCraft-26.4-Modern-Home-Ultra7.apk" download="QuestCraft-26.4-Modern-Home-Ultra7.apk">
               <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19.5h16"/></svg>
               <span>Download Experimental (127.4 MB)</span>
               <span class="btn-pill-ultra">ULTRA</span>
@@ -137,9 +137,9 @@
               <strong data-copy-label>Stable SHA-256</strong>
               <code>217f812b…15f6799</code>
             </button>
-            <button type="button" class="pill pill-copy" data-copy="57091fa08f17d106e52565dea652a10d6ccb38767764b8b93ea89d57469c8a52" aria-label="Copy Experimental Ultra APK SHA-256 checksum">
+            <button type="button" class="pill pill-copy" data-copy="b43d3be1391a68b056bbffc075400ef9d5e6310d4582ffdecd99762bf1c39c50" aria-label="Copy Experimental Ultra APK SHA-256 checksum">
               <strong data-copy-label>Ultra SHA-256</strong>
-              <code>57091fa0…469c8a52</code>
+              <code>b43d3be1…1c39c50</code>
             </button>
           </div>
           <p class="login-fix-note build-note">Same signing key for Stable and Experimental — switch anytime without losing worlds or sign-in.</p>
@@ -149,7 +149,7 @@
               <span class="update-log-title">
                 <svg class="update-log-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4.5h11l3 3v12H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
                 <span>What's New &amp; Update Log</span>
-                <span class="update-log-hint">Ultra 6 · Stable</span>
+                <span class="update-log-hint">Ultra 7 · Stable</span>
               </span>
               <svg class="update-log-chevron" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </summary>
@@ -157,8 +157,8 @@
             <div class="update-log-body">
               <article class="log-entry log-entry-ultra">
                 <header class="log-head">
-                  <span class="log-badge log-badge-ultra">Ultra 6</span>
-                  <h3 class="log-name">Experimental Ultra 6</h3>
+                  <span class="log-badge log-badge-ultra">Ultra 7</span>
+                  <h3 class="log-name">Experimental Ultra 7</h3>
                   <span class="log-tag log-tag-current">Current</span>
                 </header>
 
@@ -166,11 +166,12 @@
                   <section class="log-group">
                     <h4 class="log-group-title"><span class="log-dot log-dot-emerald" aria-hidden="true"></span>Performance &amp; Engine</h4>
                     <ul class="log-list" role="list">
-                      <li>Java 25 Compact Object Headers with 6-core G1GC tuning</li>
-                      <li>Launch crash fix: experimental G1GC flags unlocked, startup memory pre-touch removed</li>
-                      <li>OpenXR hardware sharpening at 0.88× VR scale, steady 72 Hz target</li>
-                      <li>ImmediatelyFast &amp; BadOptimizations</li>
-                      <li>Stutter cleanup: LambDynamicLights fastest, lighter 8-ray Sound Physics, 2-thread Sodium chunk builders</li>
+                      <li>OpenXR Fixed Foveated Rendering (Medium) with automatic runtime fallback</li>
+                      <li>OpenXR Sustained Boost Clocks (<code>XR_EXT_performance_settings</code>) for CPU &amp; GPU</li>
+                      <li>Decoupled 5-chunk simulation distance (Smooth 6 · Balanced 7 · Shaders 5 chunks)</li>
+                      <li>Noisiumed 26.4 chunk-gen optimization, ImmediatelyFast &amp; BadOptimizations</li>
+                      <li>Java 25 Compact Object Headers + 6-core G1GC, OpenXR hardware sharpening (0.88×, 72 Hz)</li>
+                      <li>Stutter cleanup: LambDynamicLights fastest, 8-ray Sound Physics, 2-thread Sodium chunk builders</li>
                     </ul>
                   </section>
 

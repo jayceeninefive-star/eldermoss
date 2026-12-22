@@ -950,3 +950,555 @@ dialog.lightbox::backdrop {
   .update-log-chevron, .update-log, .update-log-summary { transition: none; }
 }
 
+/* === QuestCraft Ultra 7 Site & Gallery Upgrades === */
+
+[hidden] {
+  display: none !important;
+}
+
+/* 3-Step Quest 3S Install Strip (directly below Ultra 7 download CTA) */
+.install-strip {
+  margin-top: 1.3rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: rgba(9, 13, 24, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.install-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.install-step {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: .85rem .95rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.install-step-icon {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.34);
+}
+
+.install-step-icon-amethyst {
+  color: #e9d5ff;
+  background: rgba(168, 85, 247, 0.16);
+  border-color: rgba(192, 132, 252, 0.38);
+}
+
+.install-step-icon-emerald {
+  color: #86efac;
+  background: rgba(38, 196, 120, 0.16);
+  border-color: rgba(62, 224, 143, 0.38);
+}
+
+.install-step-copy {
+  min-width: 0;
+}
+
+.install-step-kicker {
+  display: block;
+  font-size: .7rem;
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+
+.install-step-title {
+  display: block;
+  margin-top: .1rem;
+  font-size: .95rem;
+  font-weight: 750;
+  color: #ffffff;
+}
+
+.install-step-desc {
+  margin: .2rem 0 0;
+  font-size: .84rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+/* Compact "Opening in Quest Browser?" Copy URL Pill */
+.quest-url-bar {
+  margin-top: .8rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .6rem .65rem .6rem 1.05rem;
+  border-radius: 999px;
+  background: rgba(15, 22, 38, 0.72);
+  border: 1px solid rgba(125, 211, 252, 0.24);
+}
+
+.quest-url-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  min-width: 0;
+}
+
+.quest-url-label {
+  font-size: .84rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.quest-url-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .86rem;
+  font-weight: 650;
+  color: #e0f2fe;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.26);
+}
+
+.quest-url-copy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45rem;
+  min-height: 40px;
+  padding: .48rem 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.48);
+  background: rgba(56, 189, 248, 0.18);
+  color: #f0f9ff;
+  font: 700 .84rem/1 inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .18s ease, border-color .18s ease, transform .15s ease;
+}
+
+.quest-url-copy:hover {
+  background: rgba(56, 189, 248, 0.3);
+  border-color: rgba(125, 211, 252, 0.78);
+  transform: translateY(-1px);
+}
+
+.quest-url-copy.is-copied,
+.copy-mini.is-copied {
+  background: rgba(38, 196, 120, 0.24);
+  border-color: rgba(62, 224, 143, 0.65);
+  color: #dcfce7;
+}
+
+/* Verify APK & Release Details Dropdown */
+.verify-details {
+  margin-top: .75rem;
+  border-radius: 18px;
+  background: rgba(9, 13, 24, 0.52);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.verify-summary {
+  cursor: pointer;
+  list-style: none;
+  padding: .85rem 1.05rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  font-size: .92rem;
+  font-weight: 650;
+  color: var(--muted);
+  transition: color .18s ease, background .18s ease;
+}
+
+.verify-summary::-webkit-details-marker {
+  display: none;
+}
+
+.verify-summary:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.verify-summary-title {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+}
+
+.verify-details[open] .adb-chevron {
+  transform: rotate(180deg);
+}
+
+.verify-body {
+  padding: .2rem 1.05rem 1.1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.verify-links {
+  margin-top: .85rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+
+.verify-link-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  padding: .52rem .95rem;
+  border-radius: 999px;
+  font-size: .84rem;
+  font-weight: 650;
+  text-decoration: none;
+  color: #e0f2fe;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background .18s ease, border-color .18s ease;
+}
+
+.verify-link-pill:hover {
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.48);
+}
+
+.verify-link-primary {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.42);
+}
+
+.verify-hash-list {
+  margin-top: .9rem;
+  display: grid;
+  gap: .75rem;
+}
+
+.verify-hash-item .code-row {
+  margin-top: .35rem;
+}
+
+.verify-hash-label {
+  display: block;
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--subtle);
+}
+
+.selectable-hash {
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+/* Interactive Sunset <-> Night Aurora Drag Slider */
+.compare-card {
+  padding: .65rem;
+  border-radius: 26px;
+}
+
+.compare-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #0a0d17;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: ew-resize;
+}
+
+.compare-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.compare-overlay {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 0 50%);
+  pointer-events: none;
+}
+
+.compare-tag {
+  position: absolute;
+  top: 1rem;
+  z-index: 3;
+  padding: .42rem .88rem;
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 750;
+  letter-spacing: .03em;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  pointer-events: none;
+}
+
+.compare-tag-left {
+  left: 1rem;
+  color: #fef3c7;
+  background: rgba(38, 19, 8, 0.72);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+.compare-tag-right {
+  right: 1rem;
+  color: #e9d5ff;
+  background: rgba(20, 11, 38, 0.76);
+  border: 1px solid rgba(192, 132, 252, 0.48);
+}
+
+.compare-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  z-index: 4;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 0 18px rgba(192, 132, 252, 0.75);
+  pointer-events: none;
+}
+
+.compare-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: rgba(20, 12, 36, 0.84);
+  border: 2px solid rgba(233, 213, 255, 0.82);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.compare-range {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: ew-resize;
+}
+
+.compare-stage:has(.compare-range:focus-visible) {
+  outline: 2px solid var(--sky-bright);
+  outline-offset: 4px;
+}
+
+/* Section Head Row + Editorial Bento Gallery */
+.section-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.tour-inline-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 42px;
+  padding: .5rem 1.05rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: .88rem;
+  font-weight: 700;
+  color: #f3e8ff;
+  background: rgba(168, 85, 247, 0.18);
+  border: 1px solid rgba(192, 132, 252, 0.45);
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+
+.tour-inline-pill:hover {
+  background: rgba(168, 85, 247, 0.3);
+  border-color: rgba(216, 180, 254, 0.72);
+  transform: translateY(-1px);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bento-hero {
+  grid-column: span 4;
+}
+
+.bento-side {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-side .shot-thumb {
+  flex: 1 1 auto;
+  aspect-ratio: auto;
+  min-height: 12rem;
+}
+
+.bento-half {
+  grid-column: span 3;
+}
+
+.bento-third {
+  grid-column: span 2;
+}
+
+.gallery-more-wrap {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.gallery-more-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: .62rem 1.35rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.055);
+  color: var(--text);
+  font: 650 .9rem/1 inherit;
+  cursor: pointer;
+  transition: background .18s ease, border-color .18s ease, transform .15s ease;
+}
+
+.gallery-more-btn:hover {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.45);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 860px) {
+  .install-steps {
+    grid-template-columns: 1fr;
+  }
+  .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .bento-hero {
+    grid-column: span 2;
+  }
+  .bento-side,
+  .bento-half,
+  .bento-third {
+    grid-column: span 1;
+  }
+  .bento-side .shot-thumb {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .quest-url-bar {
+    border-radius: 18px;
+    padding: .75rem .85rem;
+  }
+  .quest-url-copy {
+    width: 100%;
+    min-height: 46px;
+  }
+  .bento-grid {
+    grid-template-columns: 1fr;
+  }
+  .bento-hero,
+  .bento-side,
+  .bento-half,
+  .bento-third {
+    grid-column: span 1;
+  }
+  .compare-tag {
+    top: .65rem;
+    padding: .34rem .7rem;
+    font-size: .74rem;
+  }
+  .compare-tag-left { left: .65rem; }
+  .compare-tag-right { right: .65rem; }
+}
+
+/* === Bento & Mobile Nav Polish === */
+
+.bento-grid .shot-btn {
+  display: flex;
+  flex-direction: column;
+}
+
+.bento-grid .shot-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.bento-grid .bento-side .shot-thumb {
+  flex: 1 1 auto;
+  aspect-ratio: auto;
+  min-height: 12rem;
+}
+
+.bento-grid .shot-cap {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 460px) {
+  .nav-shell {
+    gap: .45rem;
+    padding: .45rem .55rem .45rem .65rem;
+  }
+  .nav-left {
+    gap: .45rem;
+  }
+  .brand span {
+    display: none;
+  }
+  .hub-back {
+    padding: .42rem .68rem;
+    font-size: .82rem;
+  }
+  .nav-dl {
+    padding: .48rem .85rem;
+    font-size: .82rem;
+  }
+}

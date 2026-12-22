@@ -1,0 +1,394 @@
+:root {
+  color-scheme: dark;
+  --glass-bg: rgba(20, 12, 36, 0.76);
+  --glass-bg-hover: rgba(34, 21, 58, 0.86);
+  --glass-stroke: rgba(216, 184, 255, 0.28);
+  --glass-stroke-strong: rgba(226, 200, 255, 0.56);
+  --text: #f7f2ff;
+  --muted: #cabce0;
+  --amethyst: #c084fc;
+  --amethyst-soft: rgba(192, 132, 252, 0.22);
+  --sky: #38bdf8;
+  --amber: #f59e0b;
+  --teal: #2dd4bf;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #0d0818;
+  color: var(--text);
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+canvas#c {
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  display: block;
+  touch-action: none;
+  cursor: grab;
+}
+
+canvas#c:active {
+  cursor: grabbing;
+}
+
+:focus-visible {
+  outline: 2px solid #e9d5ff;
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Top Floating Bar */
+.tour-top {
+  position: fixed;
+  top: max(14px, env(safe-area-inset-top));
+  left: max(14px, env(safe-area-inset-left));
+  right: max(14px, env(safe-area-inset-right));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  pointer-events: none;
+}
+
+.tour-top > * {
+  pointer-events: auto;
+}
+
+.tour-brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-stroke);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 12px 32px -10px rgba(8, 3, 18, 0.78);
+}
+
+.tour-brand-title {
+  font-weight: 750;
+  font-size: 15px;
+  letter-spacing: 0.01em;
+  color: #efe2ff;
+  white-space: nowrap;
+}
+
+.tour-stop-badge {
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 650;
+  color: #f3e8ff;
+  background: var(--amethyst-soft);
+  border: 1px solid rgba(216, 180, 254, 0.32);
+  white-space: nowrap;
+}
+
+.tour-tip {
+  font-size: 12.5px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.tour-top-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tour-dl-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 46px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 750;
+  color: #05131f;
+  background: linear-gradient(135deg, #38bdf8, #3ee08f);
+  box-shadow: 0 10px 26px -8px rgba(56, 189, 248, 0.65);
+  white-space: nowrap;
+  transition: transform 0.18s ease, filter 0.18s ease;
+}
+
+.tour-dl-pill:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.07);
+}
+
+.tour-icon-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 46px;
+  min-width: 46px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-stroke);
+  background: var(--glass-bg);
+  color: var(--text);
+  font: 600 13px/1 inherit;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 28px -10px rgba(8, 3, 18, 0.78);
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+}
+
+.tour-icon-pill:hover {
+  background: var(--glass-bg-hover);
+  border-color: var(--glass-stroke-strong);
+}
+
+/* Bottom Floating Frosted Pill Bar */
+.tour-dock {
+  position: fixed;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  max-width: calc(100vw - 24px);
+  padding: 7px;
+  border-radius: 999px;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-stroke);
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 16px 40px -12px rgba(7, 2, 16, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.tour-dock-inner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  border-radius: 999px;
+}
+
+.tour-dock-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  min-height: 44px;
+  padding: 0 15px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--muted);
+  font: 600 13.5px/1 inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.15s ease;
+}
+
+.pill-btn:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.pill-btn[aria-pressed="true"],
+.pill-btn.is-active {
+  color: #ffffff;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.42), rgba(56, 189, 248, 0.28));
+  border-color: rgba(226, 200, 255, 0.52);
+  box-shadow: 0 6px 18px -6px rgba(168, 85, 247, 0.55);
+}
+
+.pill-divider {
+  width: 1px;
+  height: 24px;
+  flex: 0 0 auto;
+  margin: 0 2px;
+  background: rgba(226, 200, 255, 0.22);
+}
+
+.pill-mood {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.34);
+}
+
+.pill-mood:hover {
+  color: #fef3c7;
+  background: rgba(245, 158, 11, 0.22);
+}
+
+.pill-mood.is-aurora {
+  color: #d8f8f3;
+  background: linear-gradient(135deg, rgba(168, 85, 247, 0.34), rgba(45, 212, 191, 0.26));
+  border-color: rgba(94, 234, 212, 0.46);
+}
+
+.pill-auto.is-playing {
+  color: #d1fae5;
+  background: rgba(38, 196, 120, 0.22);
+  border-color: rgba(62, 224, 143, 0.48);
+}
+
+.tour-show-btn {
+  position: fixed;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+/* Fallback Still */
+#still {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background: #0f0a1a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#still img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.72;
+}
+
+#still .still-card {
+  position: absolute;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(92vw, 480px);
+  padding: 16px 22px;
+  border-radius: 24px;
+  background: rgba(20, 12, 36, 0.88);
+  border: 1px solid var(--glass-stroke);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  text-align: center;
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.8);
+}
+
+#still .still-card p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+#still .still-card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #38bdf8, #3ee08f);
+  color: #05131f;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 760px) {
+  .tour-tip {
+    display: none;
+  }
+  .tour-brand-pill {
+    padding: 6px 12px;
+    gap: 7px;
+    min-height: 44px;
+  }
+  .tour-brand-title {
+    font-size: 13.5px;
+  }
+  .tour-dl-pill {
+    min-height: 44px;
+    padding: 8px 13px;
+    font-size: 12.5px;
+  }
+  .tour-icon-pill {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 11px;
+  }
+  .tour-icon-label {
+    display: none;
+  }
+  .tour-dock {
+    width: calc(100vw - 20px);
+    padding: 6px;
+  }
+  .pill-btn {
+    min-height: 48px;
+    padding: 0 14px;
+    font-size: 13.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-dl-pill,
+  .tour-icon-pill,
+  .pill-btn {
+    transition: none;
+  }
+}
+
+@media (max-width: 440px) {
+  .tour-top {
+    top: max(10px, env(safe-area-inset-top));
+    left: max(10px, env(safe-area-inset-left));
+    right: max(10px, env(safe-area-inset-right));
+    gap: 6px;
+  }
+  .tour-brand-pill {
+    padding: 5px 10px;
+    gap: 6px;
+  }
+  .tour-brand-title {
+    font-size: 13px;
+  }
+  .tour-stop-badge {
+    padding: 2px 8px;
+    font-size: 11.5px;
+  }
+  .tour-top-actions {
+    gap: 6px;
+  }
+  .tour-dl-pill {
+    padding: 8px 11px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .tour-icon-pill {
+    min-width: 40px;
+    min-height: 40px;
+    padding: 0 9px;
+  }
+}

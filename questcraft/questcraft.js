@@ -1,34 +1,45 @@
-(() => {
+(function () {
+  "use strict";
+
   const statusEl = document.getElementById("copy-status");
 
   async function copyText(text, btn) {
+    if (!text) return;
     let ok = false;
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      try {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(text);
         ok = true;
-      } catch (_) {}
+      }
+    } catch (_e) {
+      ok = false;
     }
     if (!ok) {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.setAttribute("readonly", "");
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      try { ok = document.execCommand("copy"); } catch (_) {}
-      ta.remove();
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.className = "sr-only";
+        document.body.appendChild(ta);
+        ta.select();
+        ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+      } catch (_e) {
+        ok = false;
+      }
     }
+
     if (ok && btn) {
-      const labelEl = btn.querySelector("[data-copy-label]");
-      const orig = labelEl ? labelEl.textContent : btn.textContent;
-      if (labelEl) labelEl.textContent = "Copied!";
+      const label = btn.querySelector("[data-copy-label]");
+      const orig = label ? label.textContent : btn.textContent;
+      if (label) label.textContent = "Copied!";
       else btn.textContent = "Copied!";
-      if (statusEl) statusEl.textContent = "Copied to clipboard";
-      setTimeout(() => {
-        if (labelEl) labelEl.textContent = orig;
+      btn.classList.add("is-copied");
+      if (statusEl) statusEl.textContent = "Copied to clipboard.";
+      window.setTimeout(() => {
+        if (label) label.textContent = orig;
         else btn.textContent = orig;
+        btn.classList.remove("is-copied");
       }, 1800);
     }
   }
@@ -39,7 +50,82 @@
     });
   });
 
-  // Lightbox
+  // Sunset <-> Night Aurora drag slider (CSP-safe via adoptedStyleSheets)
+  const stage = document.getElementById("compare-stage");
+  const range = document.getElementById("compare-range");
+  if (stage && range) {
+    let compareSheet = null;
+    try {
+      if ("adoptedStyleSheets" in document && typeof CSSStyleSheet === "function") {
+        compareSheet = new CSSStyleSheet();
+        document.adoptedStyleSheets = [...document.adoptedStyleSheets, compareSheet];
+      }
+    } catch (_e) {
+      compareSheet = null;
+    }
+
+    function applySplit(pct) {
+      const clamped = Math.max(0, Math.min(100, Number(pct)));
+      const rounded = Math.round(clamped * 10) / 10;
+      range.value = String(Math.round(rounded));
+      if (compareSheet) {
+        compareSheet.replaceSync(
+          ".compare-overlay{clip-path:inset(0 0 0 " + rounded + "%);}" +
+          ".compare-divider{left:" + rounded + "%;}"
+        );
+      }
+    }
+
+    applySplit(50);
+
+    range.addEventListener("input", () => {
+      applySplit(range.value);
+    });
+
+    let dragging = false;
+    function updateFromClientX(clientX) {
+      const rect = stage.getBoundingClientRect();
+      if (rect.width <= 0) return;
+      const pct = ((clientX - rect.left) / rect.width) * 100;
+      applySplit(pct);
+    }
+
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.target === range) return;
+      dragging = true;
+      stage.setPointerCapture(e.pointerId);
+      updateFromClientX(e.clientX);
+    });
+
+    stage.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      updateFromClientX(e.clientX);
+    });
+
+    function stopDrag() {
+      dragging = false;
+    }
+    stage.addEventListener("pointerup", stopDrag);
+    stage.addEventListener("lostpointercapture", stopDrag);
+  }
+
+  // Bento Gallery "Show all 12" toggle
+  const toggleBtn = document.getElementById("gallery-toggle");
+  const extraShots = Array.from(document.querySelectorAll("[data-extra]"));
+  if (toggleBtn && extraShots.length > 0) {
+    let expanded = false;
+    toggleBtn.addEventListener("click", () => {
+      expanded = !expanded;
+      extraShots.forEach((el) => {
+        el.hidden = !expanded;
+      });
+      toggleBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+      const span = toggleBtn.querySelector("span");
+      if (span) span.textContent = expanded ? "Show top 6 previews" : "Show all 12 previews";
+    });
+  }
+
+  // Lightbox (browses all 12 stills even when bento shows top 6)
   const dialog = document.getElementById("lightbox");
   const lbImg = document.getElementById("lb-img");
   const lbTitle = document.getElementById("lb-title");

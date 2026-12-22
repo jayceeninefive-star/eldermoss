@@ -103,6 +103,10 @@
   let nightTarget = 0;
   let hourOverride = null;
 
+  // Startup purple load-in descent (2.45 s, matches QuestCraft APK)
+  const ENTRY_MS = 2450;
+  let entryStart = reduce ? 0 : performance.now();
+
   // Stop transition state
   let transitionId = 0;
   let inTransit = false;
@@ -152,6 +156,19 @@
     }
 
     g.uniform1f(loc("fade"), 0);
+    const launchLoc = loc("uLaunchProgress");
+    if (launchLoc) g.uniform1f(launchLoc, 0);
+    let ep = 0;
+    if (entryStart > 0) {
+      const elapsed = performance.now() - entryStart;
+      if (elapsed >= ENTRY_MS) {
+        entryStart = 0;
+      } else {
+        ep = 1 - elapsed / ENTRY_MS;
+      }
+    }
+    const entryLoc = loc("uEntryProgress");
+    if (entryLoc) g.uniform1f(entryLoc, ep);
     g.uniform3f(loc("eyeP"), 0, 1.56, 0);
 
     const s = stops[which];
@@ -325,6 +342,7 @@
     yaw = a;
     pitch = p;
     hourOverride = n;
+    entryStart = 0;
     dipAmount = 0;
     draw(typeof sec === "number" ? sec : 5);
     return [g.getError(), canvas.toDataURL("image/jpeg", 0.96)];

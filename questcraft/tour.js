@@ -103,8 +103,9 @@
   let nightTarget = 0;
   let hourOverride = null;
 
-  // Startup purple load-in descent (2.45 s, matches QuestCraft APK)
-  const ENTRY_MS = 2450;
+  // Startup purple load-in descent (4.8 s load-in, 4.2 s launch-out, matches QuestCraft Ultra 8 APK)
+  const ENTRY_MS = 4800;
+  const LAUNCH_MS = 4200;
   let entryStart = reduce ? 0 : performance.now();
 
   // Stop transition state

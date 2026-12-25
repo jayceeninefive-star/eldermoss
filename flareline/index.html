@@ -29,7 +29,7 @@
       "name": "Flareline",
       "softwareVersion": "0.16.0",
       "url": "https://xkronos.co/flareline/",
-      "description": "VR shooter for Meta Quest 3 / 3S with a CoD-style bottom-right HUD, fixed Jump, aligned Red Dot, easy Katana-Axe and EMP Shock, improved tracers, upgraded operators, Calibration, remappable Controls, 4 sight modes with Weld as default, an animated K9 Kestrel pistol, lobby operator platform, 3v3 Team Deathmatch vs Bots, 4 cosmic/magma tactical operators, jump, sprint and tactical slide, VR throw physics, EMP grenade and Katana-Axe throwables, hardened netcode and Quest 3S 90 Hz optimizations.",
+      "description": "VR shooter for Meta Quest 3 / 3S with a tactical bottom-right HUD, fixed Jump, aligned Red Dot, easy Katana-Axe and EMP Shock, improved tracers, upgraded operators, Calibration, remappable Controls, 4 sight modes with Weld as default, an animated K9 Kestrel pistol, lobby operator platform, 3v3 Team Deathmatch vs Bots, 4 cosmic/magma tactical operators, jump, sprint and tactical slide, VR throw physics, EMP grenade and Katana-Axe throwables, hardened netcode and Quest 3S 90 Hz optimizations.",
       "operatingSystem": "Meta Quest 3 / 3S (Android)",
       "applicationCategory": "GameApplication",
       "image": "https://xkronos.co/flareline/gallery/combat.webp",
@@ -80,7 +80,7 @@
     <main id="main" class="wrap" tabindex="-1">
       <header id="top" class="glass hero-card">
         <div class="hero-media">
-          <img src="/flareline/gallery/combat.webp" srcset="/flareline/gallery/combat-640.webp 640w, /flareline/gallery/combat.webp 1280w" sizes="(min-width: 52rem) 46rem, 100vw" alt="Flareline v0.16.0 Cargo Yard 3-lane shipping yard with cosmic operators and the CoD-style bottom-right HUD" width="1280" height="720" decoding="async" fetchpriority="high">
+          <img src="/flareline/gallery/combat.webp" srcset="/flareline/gallery/combat-640.webp 640w, /flareline/gallery/combat.webp 1280w" sizes="(min-width: 52rem) 46rem, 100vw" alt="Flareline v0.16.0 Cargo Yard 3-lane shipping yard with cosmic operators and the tactical bottom-right HUD" width="1280" height="720" decoding="async" fetchpriority="high">
           <div class="hero-media-scrim" aria-hidden="true"></div>
           <span class="hero-badge"><span class="hero-dot" aria-hidden="true"></span>Meta Quest 3 / 3S &nbsp;·&nbsp; 8.12 MB &nbsp;·&nbsp; Signed xKronos</span>
         </div>
@@ -144,8 +144,8 @@
           <figcaption>3v3 TDM vs Bots</figcaption>
         </figure>
         <figure class="shot">
-          <img src="/flareline/gallery/slide.webp" srcset="/flareline/gallery/slide-640.webp 640w, /flareline/gallery/slide.webp 1280w" sizes="(min-width: 48rem) 22rem, 78vw" alt="Flareline v0.16.0 tactical slide with the K9 sidearm, a bullet tracer, cosmic operators and the CoD-style bottom-right HUD" width="1280" height="720" loading="lazy" decoding="async">
-          <figcaption>Tactical Slide + CoD HUD</figcaption>
+          <img src="/flareline/gallery/slide.webp" srcset="/flareline/gallery/slide-640.webp 640w, /flareline/gallery/slide.webp 1280w" sizes="(min-width: 48rem) 22rem, 78vw" alt="Flareline v0.16.0 tactical slide with the K9 sidearm, a bullet tracer, cosmic operators and the tactical bottom-right HUD" width="1280" height="720" loading="lazy" decoding="async">
+          <figcaption>Tactical Slide + Tactical HUD</figcaption>
         </figure>
         <figure class="shot">
           <img src="/flareline/gallery/controls.webp" srcset="/flareline/gallery/controls-640.webp 640w, /flareline/gallery/controls.webp 1280w" sizes="(min-width: 48rem) 22rem, 78vw" alt="Flareline v0.16.0 read-only Standard Controls Reference: right stick turn, R3 crouch or slide, auto-grip, L Grip EMP, R Grip Katana-Axe, B reload" width="1280" height="720" loading="lazy" decoding="async">
@@ -164,10 +164,10 @@
           </summary>
           <div class="log-body">
             <ul class="log-list" role="list">
-              <li><strong>Fortnite Stylized PBR Textures &amp; Unified Daylight Lighting</strong> — fixed high-res Quest 3S normal underflow and sRGB/linear gamma mismatch across all 4 shaders, locked every shader and 2048×2048 8-tap soft shadow pass to one unified sun vector per map with cool sky-blue shadow bounce and Fresnel rim highlights, and added 4 mipmapped 512×512 procedural PBR textures plus an azure-to-gold daylight sky with cumulus clouds.</li>
-              <li><strong>6 Handcrafted Stylized Fortnite Environment Props</strong> — populated Cargo Yard (12 props), Concourse (14 props), and OG Terminal (14 props) with sculpted Forklifts, Pallet + Industrial Drums, Terminal Benches with foliage planters, glowing Holo Kiosks, Tactical Supply Crates, and Worklight Tripods casting real-time sun shadows.</li>
+              <li><strong>Stylized PBR Textures &amp; Unified Daylight Lighting</strong> — fixed high-res Quest 3S normal underflow and sRGB/linear gamma mismatch across all 4 shaders, locked every shader and 2048×2048 8-tap soft shadow pass to one unified sun vector per map with cool sky-blue shadow bounce and Fresnel rim highlights, and added 4 mipmapped 512×512 procedural PBR textures plus an azure-to-gold daylight sky with cumulus clouds.</li>
+              <li><strong>6 Handcrafted Stylized Environment Props</strong> — populated Cargo Yard (12 props), Concourse (14 props), and OG Terminal (14 props) with sculpted Forklifts, Pallet + Industrial Drums, Terminal Benches with foliage planters, glowing Holo Kiosks, Tactical Supply Crates, and Worklight Tripods casting real-time sun shadows.</li>
               <li><strong>Physical HMD Head-Crouch Sync</strong> — tracks each player's standing eye height and smoothly crouches your character, hitbox/headshots, crouch-walk speed, and grounded third-person operator rig when you physically crouch down in VR, coexisting cleanly with R3 crouch and slide with zero camera double-dip.</li>
-              <li><strong>3rd Selectable Map — OG Terminal (Remastered)</strong> — brought back OG Terminal (Solar Terminal) in the lobby and in-match map switcher, rebuilt to v0.16 quality (20,990 tris of chamfered monoliths, octagonal fluted columns, 18-segment curved steel roof arches, Solar Control Tower skyline, 1:1 collision, 3-lane TDM spawns/waypoints, and 14 Fortnite props).</li>
+              <li><strong>3rd Selectable Map — OG Terminal (Remastered)</strong> — brought back OG Terminal (Solar Terminal) in the lobby and in-match map switcher, rebuilt to v0.16 quality (20,990 tris of chamfered monoliths, octagonal fluted columns, 18-segment curved steel roof arches, Solar Control Tower skyline, 1:1 collision, 3-lane TDM spawns/waypoints, and 14 stylized props).</li>
             </ul>
           </div>
         </details>
@@ -255,7 +255,7 @@
               <div class="log-body">
                 <ul class="log-list" role="list">
                   <li><strong>One standard control scheme</strong> — button mapping is removed. Right Stick X turns only, R3 tap crouches and R3 hold slides, the gun auto-grips when the off-hand reaches the foregrip, L Grip throws EMP, R Grip throws the Katana-Axe, and holding the Left Menu button opens the scoreboard. B reloads, A jumps, Y swaps.</li>
-                  <li><strong>Cargo Yard and Concourse</strong> — two new CoD-style 3-lane maps, inspired by Shipment and Terminal, with visuals aligned to the collision layout. Pick a map in the lobby or switch maps from the match menu.</li>
+                  <li><strong>Cargo Yard and Concourse</strong> — two new tactical 3-lane maps with visuals aligned to the collision layout. Pick a map in the lobby or switch maps from the match menu.</li>
                   <li><strong>TDM match flow</strong> — a 5-second countdown before the match starts, a 3v3 scoreboard with kills, deaths and K/D, and a Victory or Defeat screen with Play Again and Lobby.</li>
                   <li><strong>Throw and shot effects</strong> — clearer EMP and Katana-Axe hold, aim and throw animations, plus a compact 4-petal muzzle flash, recoil smoke, tracers and impact flashes.</li>
                 </ul>
@@ -307,7 +307,7 @@
               </summary>
               <div class="log-body">
                 <ul class="log-list" role="list">
-                  <li><strong>CoD-style bottom-right floating HUD</strong> — active weapon and rounds / mag, stowed weapon, Katana-Axe and EMP Shock counts with cooldown fill and button hints, plus your HP bar, tucked into the corner clear of the optic.</li>
+                  <li><strong>Tactical bottom-right floating HUD</strong> — active weapon and rounds / mag, stowed weapon, Katana-Axe and EMP Shock counts with cooldown fill and button hints, plus your HP bar, tucked into the corner clear of the optic.</li>
                   <li><strong>Improved bullet traces and effects</strong> — brighter tapered bullet tracers, a sharper muzzle flash, and ricochet sparks with an impact ring.</li>
                   <li><strong>Getting-shot effect</strong> — a subtle crimson edge vignette when you take a hit, without covering your view.</li>
                   <li><strong>Fixed Jump</strong> — Jump is back on <strong>A</strong> (right-handed) / <strong>X</strong> (left-handed), with the right-stick-up flick (<strong>R UP</strong>) kept, and every press is latched so jumps are never dropped.</li>
@@ -355,7 +355,7 @@
                   <li><strong>Real Movement</strong> — jump, tactical slide (slide-jump keeps your momentum), and VR velocity-tracked throw physics.</li>
                   <li><strong>Hot-Swap K9 Secondary</strong> — switch between the R18 and the K9 sidearm instantly, each with its own magazine.</li>
                   <li><strong>EMP Grenade</strong> — electric burst that stuns bots for 3.5 s, plus a throwable <strong>Katana-Axe</strong> with a swift, satisfying spin and 1-hit blade kills.</li>
-                  <li><strong>Snap-Weld ADS + CoD Red Dot kept intact</strong> — the snap-like cheek-weld aiming and collimated red dot you liked are unchanged.</li>
+                  <li><strong>Snap-Weld ADS + Collimated Red Dot kept intact</strong> — the snap-like cheek-weld aiming and collimated red dot you liked are unchanged.</li>
                   <li><strong>Visual fixes</strong> — crisp combat HUD and arena sign text, and the detailed operator model in the lobby and skin preview.</li>
                 </ul>
               </div>
@@ -369,8 +369,8 @@
               <div class="log-body">
                 <ul class="log-list" role="list">
                   <li><strong>Snap-Weld ADS aiming</strong> — magnetic eye-line cheek-weld, adaptive 1-Euro micro-jitter filter, and a lock-in haptic pulse.</li>
-                  <li><strong>True collimated CoD Red Dot optic</strong> — parallax-free at optical infinity, with Red Dot, Emerald, and Gold tints.</li>
-                  <li><strong>Vibrant Fortnite color palette</strong> with CoD hitmarker X feedback and kill/streak callouts.</li>
+                  <li><strong>True collimated Red Dot optic</strong> — parallax-free at optical infinity, with Red Dot, Emerald, and Gold tints.</li>
+                  <li><strong>Vibrant stylized color palette</strong> with crisp hitmarker X feedback and kill/streak callouts.</li>
                   <li><strong>3 Base Modes</strong> — Arena Rumble, Bank Rush, and Zone Control (5 rotating Hardpoint plazas with bot pathfinding).</li>
                   <li><strong>Hardened Multiplayer</strong> — sticky shot/reload sequences, 32-slot event ring, 256-packet/frame flood protection, 0.16 s crash reconnects, velocity extrapolation, instant host-shutdown bursts, and room-code internet relay hooks.</li>
                   <li><strong>Quest 3S 90 Hz stability</strong> — dynamic foveated rendering, sustained-high performance mode, AAudio pause/recovery with NaN guards, and GPU buffer &amp; shader optimizations.</li>

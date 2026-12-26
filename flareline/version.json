@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "0.28.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.28-b32/Flareline-Quest3-v0.28.apk",
-  "sha256": "cff9fae6a08ed4265edf8c9a152eba63d59d81c584213cebceeee2d5cfd3f2fd",
+  "versionCode": 33,
+  "versionName": "0.28.1",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.28.1-b33/Flareline-Quest3-v0.28.1.apk",
+  "sha256": "1afd34ba56413bd998707ec7634c8c9566a7b17fbbf311f998c03856dcb57113",
   "minSdk": 32,
-  "sizeBytes": 8813321,
-  "notes": "Polish & Feel Update: tactical radio announcer voice lines, 2.2s end-of-match slow-mo, 5-stage physical reload with dropped magazines, always-visible left arm & wrist health bar, upgraded arm IK, responsive K9 rapid fire, in-game combat music, split weapon & operator skins, and EMP/LAN fixes."
+  "sizeBytes": 8846557,
+  "notes": "Polish Patch: always-visible left arm with open hand at rest & closed fist when running, rigidly welded wrist health bar (zero floating), upgraded R18 & K9 running-with-gun arms, +16% arm-swing sprint boost, and 3+ killstreak randomized tactical radio voice callouts."
 }

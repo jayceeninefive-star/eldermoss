@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="fl-clip">
+      <rect x="0" y="0" width="512" height="512" rx="108" ry="108"/>
+    </clipPath>
+    <linearGradient id="fl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1630"/>
+      <stop offset="100%" stop-color="#060e1f"/>
+    </linearGradient>
+    <linearGradient id="fl-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b7fff"/>
+      <stop offset="100%" stop-color="#1456d9"/>
+    </linearGradient>
+    <linearGradient id="fl-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd966"/>
+      <stop offset="100%" stop-color="#e5a922"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#fl-clip)">
+    <rect width="512" height="512" fill="url(#fl-bg)"/>
+    <path d="M0,0 L512,0 L512,303 L0,417 Z" fill="#0e2147" opacity="0.72"/>
+    <path d="M66,66 L446,66 L389,446 L66,446 Z" fill="#16356e" opacity="0.32"/>
+    <path d="M298,66 L396,256 L214,446 L116,256 Z" fill="url(#fl-blue)"/>
+    <path d="M116,256 L396,256 L214,446 Z" fill="#0d3b8e"/>
+    <path d="M116,256 L298,66 L270,186 Z" fill="url(#fl-gold)"/>
+    <path d="M204,178 H374 L334,218 H246 L239,246 H318 L276,288 H230 L221,344 L166,400 Z" fill="#081226"/>
+    <path d="M218,178 H392 L352,218 H260 L253,246 H332 L290,288 H244 L235,344 L180,400 Z" fill="#fff8e7"/>
+  </g>
+</svg>

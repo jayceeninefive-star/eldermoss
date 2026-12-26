@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "0.29.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.29-b34/Flareline-Quest3-v0.29.apk",
-  "sha256": "fd086c2bd0f36124b10d32d0dfb6ae3e7b895edbc17fd8bd18478a56afbceffa",
+  "versionCode": 35,
+  "versionName": "0.30.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.30-b35/Flareline-Quest3-v0.30.apk",
+  "sha256": "83171a47c7e7b0618a5602119bc237ff40d004d3d44672d7e423d853dae5535b",
   "minSdk": 32,
-  "sizeBytes": 8862941,
-  "notes": "Graphics Overhaul Merge: 3-tier illuminated Derrick offshore rig with cranes, turbines & water, Cargo/Concourse/Terminal visual polish with instanced props cutting map draw calls, GGX metal & sapphire optic hero weapons, sealed recessed 10-cell wrist health inlay, frosted-glass Lobby sheen + single-atlas laser pointer, keeping 100% of v0.28.1 (120 Hz, 3+ killstreak radio callouts, open/fist left hand, +16% sprint boost, split skins, EMP & LAN fixes)."
+  "sizeBytes": 8961975,
+  "notes": "v0.30.0 (Build 35): 4-tier 3D surface fire killstreak, left-hand chirality and grip smoothness fix, animated Victory / Defeat / Draw screen, quieter slide, deeper tactical radio voices, recorded shooter sound effects, and map, lighting, and graphics fixes, keeping v0.29.0 graphics, 120 Hz, slow-motion finale, combat music, split skins, and LAN play."
 }

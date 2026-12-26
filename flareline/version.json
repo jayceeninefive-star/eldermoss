@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "0.34.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.34-b40/Flareline-Quest3-v0.34.apk",
-  "sha256": "f52702ac1d0998265a170927244d6ee7d5a6cc3ad52f54313eaae6c5a2dab4f7",
+  "versionCode": 41,
+  "versionName": "0.35.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.35-b41/Flareline-Quest3-v0.35.apk",
+  "sha256": "087910f05f8e2905703dddc22c6b3f20fad63a3d74cc3663ceb3d0cdf8d52893",
   "minSdk": 32,
-  "sizeBytes": 10469455,
-  "notes": "v0.34.0 (Build 40): Added Warp Acres (1:1 suburban street CQB, 104.5 x 74.1 m, 79,136 visible tris + 14,181 shadow casters in FMAP v2) as the active in-game arena while keeping all 5 earlier maps intact; restyled the Pause Menu 1:1 to match the Victory/Defeat AAA tactical card; raised hitscan (130 m), hit-volume (140 m), bot nav grid (145x105 @ 0.75 m), and LAN bounds (±56 x ±40 m, 85 m events)."
+  "sizeBytes": 10485839,
+  "notes": "v0.35.0 (Build 41): Added Operator Emotes (5 procedural clips — Boot Error, Tiny Lift, Signal Lost, Panic Flap, Dock Shuffle — with Lobby double-grip radial wheel and Victory celebrations) plus 5 full-game polish & LAN fixes: solo pause freezes simulation ticks, 3-button Victory-style Pause Menu with Join LAN Switch Map guard, stuck katana walk-over pickup, height-aware LAN prediction (slideAtHeight), Host melee event sync, left-handed arm guard, and hardened Warp Acres 1-map lock."
 }

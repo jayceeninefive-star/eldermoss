@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "0.27.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.27-b30/Flareline-Quest3-v0.27.apk",
-  "sha256": "cf19a2ceba64e1bead22cd012ad1eccdf7de93a1220de3fc5a9bac6c5ebd1cab",
+  "versionCode": 31,
+  "versionName": "0.27.1",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.27.1-b31/Flareline-Quest3-v0.27.1.apk",
+  "sha256": "e6540c5ce73bd7c76b008cc57936e7a03d3c41015844bf63f42aacdfffa11bb5",
   "minSdk": 32,
   "sizeBytes": 8714529,
-  "notes": "Restored precision VR aiming, live Lobby gun & arms, 1-draw-call OG menu vibes, tactical teammate chevrons, left-arm diegetic health LED, enemy-only hitmarkers, deeper K9/R18 audio, running-with-gun arms + arm-swing sprint boost, original mystery menu music, in-game auto-updater, and Derrick + arena cover upgrades."
+  "notes": "Hosted LAN matches are now human-only with no bots."
 }

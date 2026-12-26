@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "0.32.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.32-b37/Flareline-Quest3-v0.32.apk",
-  "sha256": "4fc855b30d9aa980e557341c68b1506b2eb84f227aae57b121729d82972bc5ef",
+  "versionCode": 38,
+  "versionName": "0.33.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.33-b38/Flareline-Quest3-v0.33.apk",
+  "sha256": "e8a45734304496980994b93965d6b1dfc2cb95b85b2cb42ba49814a9af5ed6ad",
   "minSdk": 32,
   "sizeBytes": 9322502,
-  "notes": "v0.32.0 (Build 37): Added articulated 18-joint Controller Hands & Full Arms with two-link elbow IK, independent analog trigger index curl, analog grip finger curl and thumb opposition (release trigger to point), automatic sprint fist, smooth weapon/brace transitions, dedicated R18/K9/reload/Katana-Axe/EMP hand poses, and tracked Lobby free hands, while preserving all 5 maps, 5-map LAN (Protocol v8), 4-tier Surface Fire killstreak, Victory/Defeat screens, and interchangeable Weapon/Operator skins."
+  "notes": "v0.33.0 (Build 38): Updated Terminal (12 repositioned cover/pillar/shed/sign structures and refreshed bot nav) and re-baked Stomping Grounds (removed 3 vehicles and 3 upper-deck crates, added 1 crate, repositioned 15 props including the steel frame container, 55,960 clean triangles and 334 collision boxes at 2.4x human VR scale), while preserving articulated Controller Hands & Full Arms, all 5 maps, 5-map LAN (Protocol v8), 4-tier Surface Fire killstreak, and interchangeable Weapon/Operator skins."
 }

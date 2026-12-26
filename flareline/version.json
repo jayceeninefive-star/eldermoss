@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "0.42.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.42-b49/Flareline-Quest3-v0.42.apk",
-  "sha256": "56571cd727d9eecfd6fe00dc9cc8e9dc3e8b40b31a289c5c07875302d73d121e",
+  "versionCode": 50,
+  "versionName": "0.43.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.43-b50/Flareline-Quest3-v0.43.apk",
+  "sha256": "5770aa5ac8092b346bb3ff9fbc0ddbed2b73173dc84e0391664cb4b67483a381",
   "minSdk": 32,
-  "sizeBytes": 56774000,
-  "notes": "v0.42.0 (Build 49): Sunset40 update — adds the new Halo Sunset Arena (12 combat maps total), upgrades all 6 arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold) to compact Sunset40 format 33002 with evening.rgb sunset cubemap sky, ground40 floor glow, and cover-protected spawns (preserving all Timber/Depot walkway fixes & shifting Scaffold Relay spawn); upgraded 15,604-tri smoothed Sunset40 Main Menu Fighting Stage with baked crevice AO & zero green; Range 37 spawn moved back behind the shooting stalls; gunfight & mode polish (M42 Lance 0.24s semi-auto trigger buffer + hair-trigger hysteresis, differentiated R18/V9/M42 mag/reload/recoil/haptics/HUD names, live 300s scoreboard match clock synced over LAN v12, Relay contested timer pause + classic map waypoints, Surge gold HUD & kill-refill cue)."
+  "sizeBytes": 56921126,
+  "notes": "v0.43.0 (Build 50): Fixed invisible M42 Lance & V9 weapons in-match and Range Practice; upgraded 2-tier chamfered octagonal Lobby Operator Platform with 5x sharper inner deck & 0.000m boot grounding; sculpted 5-finger tactical operator gloves & natural contrapposto idle poses; smooth one-shot 3rd-person emote camera in-match & Range (wall-clamped, auto-returns to 1st person); fixed EMP mid-air floor hit from high ground; silky-smooth Snap-Weld ADS spring & crisp collimated 2.5 MOA red dot optic; fixed Katana-Axe blade axis, throw lever arm, forward spin & teammate pass-through; sharper arena floors with anisotropic filtering; removed Halo (11 combat maps), clamped all menu text inside borders, and locked menus to laser point-and-click."
 }

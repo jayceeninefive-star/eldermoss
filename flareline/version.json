@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "0.35.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.35-b41/Flareline-Quest3-v0.35.apk",
-  "sha256": "087910f05f8e2905703dddc22c6b3f20fad63a3d74cc3663ceb3d0cdf8d52893",
+  "versionCode": 42,
+  "versionName": "0.36.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.36-b42/Flareline-Quest3-v0.36.apk",
+  "sha256": "184fa40dad65d0501c4a62e4b6a4a334814a960f9c931bc322695bfaa5fc2b74",
   "minSdk": 32,
-  "sizeBytes": 10485839,
-  "notes": "v0.35.0 (Build 41): Added Operator Emotes (5 procedural clips — Boot Error, Tiny Lift, Signal Lost, Panic Flap, Dock Shuffle — with Lobby double-grip radial wheel and Victory celebrations) plus 5 full-game polish & LAN fixes: solo pause freezes simulation ticks, 3-button Victory-style Pause Menu with Join LAN Switch Map guard, stuck katana walk-over pickup, height-aware LAN prediction (slideAtHeight), Host melee event sync, left-handed arm guard, and hardened Warp Acres 1-map lock."
+  "sizeBytes": 136772813,
+  "notes": "v0.36.0 (Build 42): New Range Lobby / Main Menu environment (illuminated indoor tactical firing range with clear sightlines to the main menu, operator pedestal, and emote wheel) and new Miniature full-detail tabletop 3v3 combat arena (2,028 collision proxies, 4,984 nav nodes, 239 native textures) as the active 3v3 TDM, FFA, and LAN map. All 6 earlier maps preserved intact in-engine alongside Operator Emotes, articulated hands, and all v0.35 polish fixes."
 }

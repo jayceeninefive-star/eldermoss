@@ -1,9 +1,9 @@
 {
-  "versionCode": 47,
-  "versionName": "0.41.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.41-b47/Flareline-Quest3-v0.41.apk",
-  "sha256": "e8f8eb84463318cc33c716109561c2e9b6a4de04868de7b11fd7bf06d6e91c20",
+  "versionCode": 48,
+  "versionName": "0.41.1",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.41.1-b48/Flareline-Quest3-v0.41.1.apk",
+  "sha256": "d3f68748a6717a15f2c0d890aec97e89bd9aaa272ca868ff40b5d237f125ac68",
   "minSdk": 32,
   "sizeBytes": 72910912,
-  "notes": "v0.41.0 (Build 47): Walk-around Main Menu Fighting Stage (strictly unarmed, Range 37 Practice preserved); NOVA modes (TDM, Relay, Surge), 3 primaries (R18 Carbine, V9 Volt, M42 Lance), 3 suits (Vesper, Bastion, Specter), 8 zero-green/zero-pink finishes, 8 emotes & 29-clip tactical announcer; full UI overlap elimination; invisible walkway collision fixes on Timber, Depot & Stomping Grounds; 1:1 held Katana-Axe angle & improved throw physics; Quest 3S 120 Hz GL optimization; LAN Protocol v11."
+  "notes": "v0.41.1 (Build 48): Wired live Fighting Stage Main Menu draw pass directly into Renderer::render() and restored double-sided rendering for Fighting Stage, Range 37, and all 6 new combat arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold); walk-around strictly unarmed lobby; NOVA modes (TDM, Relay, Surge), 3 primaries, 3 suits, 8 zero-green/zero-pink finishes, 8 emotes & 29-clip announcer; zero UI overlap; invisible walkway collision fixes; 1:1 held Katana-Axe & improved throw physics; LAN Protocol v11."
 }

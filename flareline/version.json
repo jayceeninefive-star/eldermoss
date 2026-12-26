@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "0.28.1",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.28.1-b33/Flareline-Quest3-v0.28.1.apk",
-  "sha256": "1afd34ba56413bd998707ec7634c8c9566a7b17fbbf311f998c03856dcb57113",
+  "versionCode": 34,
+  "versionName": "0.29.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.29-b34/Flareline-Quest3-v0.29.apk",
+  "sha256": "4c6fd7cfaee8cc8b57df5ee8b37dd3076e7e1021c128221f00617b8730f21dbf",
   "minSdk": 32,
-  "sizeBytes": 8846557,
-  "notes": "Polish Patch: always-visible left arm with open hand at rest & closed fist when running, rigidly welded wrist health bar (zero floating), upgraded R18 & K9 running-with-gun arms, +16% arm-swing sprint boost, and 3+ killstreak randomized tactical radio voice callouts."
+  "sizeBytes": 8862941,
+  "notes": "Graphics Overhaul Merge: 3-tier illuminated Derrick offshore rig with cranes, turbines & water, Cargo/Concourse/Terminal visual polish with instanced props cutting map draw calls, GGX metal & sapphire optic hero weapons, sealed recessed 10-cell wrist health inlay, frosted-glass Lobby sheen + single-atlas laser pointer, keeping 100% of v0.28.1 (120 Hz, 3+ killstreak radio callouts, open/fist left hand, +16% sprint boost, split skins, EMP & LAN fixes)."
 }

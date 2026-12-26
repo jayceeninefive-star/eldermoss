@@ -1,9 +1,9 @@
 {
-  "versionCode": 44,
-  "versionName": "0.38.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.38-b44/Flareline-Quest3-v0.38.apk",
-  "sha256": "00c0d1178375caba45ace3b877278c35440ea67eaf3d6ab4dcad08eb801d024d",
+  "versionCode": 45,
+  "versionName": "0.39.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.39-b45/Flareline-Quest3-v0.39.apk",
+  "sha256": "64786434104f66dff6326414185edc6303ed0224a3cf1fb27e1cd7fb1a39d5ed",
   "minSdk": 32,
-  "sizeBytes": 17023388,
-  "notes": "v0.38.0 (Build 44): Fixed sideways-gun reload arm twist across all roll angles (-180..+180 deg) and all 5 reload stages; added Drill (Wave 1 indoor warehouse CQB arena, ID 11) with transition-only v36 loader & triangle BVH collision alongside Cargo, Concourse, Terminal, Dust Yard, Stomping Grounds, and Shooting Range Practice; upgraded LAN map sync to 4-bit PROTO_VER 9."
+  "sizeBytes": 17400363,
+  "notes": "v0.39.0 (Build 45): Updated Shooting Range (Range 37 with printed paper targets & signage atlas); upgraded 48 kHz weapon fire & reload audio (R18 fire/reload, K9 fire & dedicated pistol reload, EMP blast); Emotes now work in Lobby, Range Practice & live matches with both-grips or double-grip trigger, instant first stick pick, visible operator behind translucent wheel, and local Victory celebrations; removed EMP throw aim trajectory arc for a clean in-hand hold."
 }

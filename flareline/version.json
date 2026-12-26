@@ -2,7 +2,7 @@
   "versionCode": 34,
   "versionName": "0.29.0",
   "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.29-b34/Flareline-Quest3-v0.29.apk",
-  "sha256": "4c6fd7cfaee8cc8b57df5ee8b37dd3076e7e1021c128221f00617b8730f21dbf",
+  "sha256": "fd086c2bd0f36124b10d32d0dfb6ae3e7b895edbc17fd8bd18478a56afbceffa",
   "minSdk": 32,
   "sizeBytes": 8862941,
   "notes": "Graphics Overhaul Merge: 3-tier illuminated Derrick offshore rig with cranes, turbines & water, Cargo/Concourse/Terminal visual polish with instanced props cutting map draw calls, GGX metal & sapphire optic hero weapons, sealed recessed 10-cell wrist health inlay, frosted-glass Lobby sheen + single-atlas laser pointer, keeping 100% of v0.28.1 (120 Hz, 3+ killstreak radio callouts, open/fist left hand, +16% sprint boost, split skins, EMP & LAN fixes)."

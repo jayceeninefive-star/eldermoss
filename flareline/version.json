@@ -1,9 +1,9 @@
 {
-  "versionCode": 45,
-  "versionName": "0.39.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.39-b45/Flareline-Quest3-v0.39.apk",
-  "sha256": "64786434104f66dff6326414185edc6303ed0224a3cf1fb27e1cd7fb1a39d5ed",
+  "versionCode": 46,
+  "versionName": "0.40.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.40-b46/Flareline-Quest3-v0.40.apk",
+  "sha256": "447a813926861fb82d4e966797d445ee41f8d443593a814021c80d6ad66effbb",
   "minSdk": 32,
-  "sizeBytes": 17400363,
-  "notes": "v0.39.0 (Build 45): Updated Shooting Range (Range 37 with printed paper targets & signage atlas); upgraded 48 kHz weapon fire & reload audio (R18 fire/reload, K9 fire & dedicated pistol reload, EMP blast); Emotes now work in Lobby, Range Practice & live matches with both-grips or double-grip trigger, instant first stick pick, visible operator behind translucent wheel, and local Victory celebrations; removed EMP throw aim trajectory arc for a clean in-hand hold."
+  "sizeBytes": 66488091,
+  "notes": "v0.40.0 (Build 46): All 11 combat arenas live (Cargo, Concourse, Terminal, Dust Yard, Stomping Grounds, Junction, Bazaar, Timber, Drill, Depot, Scaffold) with true Lobby/HUD names, pre-baked collision & 128x128 bot navigation; Shooting Range 37 Practice preserved; crisp 5-second match countdown banner; Post-Match Squad Emote Stage with grounded 3-operator lineup & right-stick emote flick; LAN Protocol v10 countdown & emote sync."
 }

@@ -1,9 +1,9 @@
 {
-  "versionCode": 46,
-  "versionName": "0.40.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.40-b46/Flareline-Quest3-v0.40.apk",
-  "sha256": "447a813926861fb82d4e966797d445ee41f8d443593a814021c80d6ad66effbb",
+  "versionCode": 47,
+  "versionName": "0.41.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.41-b47/Flareline-Quest3-v0.41.apk",
+  "sha256": "e8f8eb84463318cc33c716109561c2e9b6a4de04868de7b11fd7bf06d6e91c20",
   "minSdk": 32,
-  "sizeBytes": 66488091,
-  "notes": "v0.40.0 (Build 46): All 11 combat arenas live (Cargo, Concourse, Terminal, Dust Yard, Stomping Grounds, Junction, Bazaar, Timber, Drill, Depot, Scaffold) with true Lobby/HUD names, pre-baked collision & 128x128 bot navigation; Shooting Range 37 Practice preserved; crisp 5-second match countdown banner; Post-Match Squad Emote Stage with grounded 3-operator lineup & right-stick emote flick; LAN Protocol v10 countdown & emote sync."
+  "sizeBytes": 72910912,
+  "notes": "v0.41.0 (Build 47): Walk-around Main Menu Fighting Stage (strictly unarmed, Range 37 Practice preserved); NOVA modes (TDM, Relay, Surge), 3 primaries (R18 Carbine, V9 Volt, M42 Lance), 3 suits (Vesper, Bastion, Specter), 8 zero-green/zero-pink finishes, 8 emotes & 29-clip tactical announcer; full UI overlap elimination; invisible walkway collision fixes on Timber, Depot & Stomping Grounds; 1:1 held Katana-Axe angle & improved throw physics; Quest 3S 120 Hz GL optimization; LAN Protocol v11."
 }

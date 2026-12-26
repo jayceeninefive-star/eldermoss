@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "0.31.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.31-b36/Flareline-Quest3-v0.31.apk",
-  "sha256": "76d2e393555bde701e260c049e58c07735428ad1e55c9671d9fd0f11e6c8f341",
+  "versionCode": 37,
+  "versionName": "0.32.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.32-b37/Flareline-Quest3-v0.32.apk",
+  "sha256": "4fc855b30d9aa980e557341c68b1506b2eb84f227aae57b121729d82972bc5ef",
   "minSdk": 32,
   "sizeBytes": 9322502,
-  "notes": "v0.31.0 (Build 36): Updated Derrick into Dust Yard with revised mid-lane manifold cover and cleared west-lane crates, added new 5th playable map Stomping Grounds (two-story CQB courtyard with 4 walkable ramps and warm desert tan ground), widened LAN protocol (v8) with 3-bit map sync and expanded arena bounds, expanded Lobby and Pause map cycling to all 5 maps, and added dedicated spatial reverb presets."
+  "notes": "v0.32.0 (Build 37): Added articulated 18-joint Controller Hands & Full Arms with two-link elbow IK, independent analog trigger index curl, analog grip finger curl and thumb opposition (release trigger to point), automatic sprint fist, smooth weapon/brace transitions, dedicated R18/K9/reload/Katana-Axe/EMP hand poses, and tracked Lobby free hands, while preserving all 5 maps, 5-map LAN (Protocol v8), 4-tier Surface Fire killstreak, Victory/Defeat screens, and interchangeable Weapon/Operator skins."
 }

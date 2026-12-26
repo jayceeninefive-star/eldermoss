@@ -1,9 +1,9 @@
 {
-  "versionCode": 48,
-  "versionName": "0.41.1",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.41.1-b48/Flareline-Quest3-v0.41.1.apk",
-  "sha256": "d3f68748a6717a15f2c0d890aec97e89bd9aaa272ca868ff40b5d237f125ac68",
+  "versionCode": 49,
+  "versionName": "0.42.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.42-b49/Flareline-Quest3-v0.42.apk",
+  "sha256": "56571cd727d9eecfd6fe00dc9cc8e9dc3e8b40b31a289c5c07875302d73d121e",
   "minSdk": 32,
-  "sizeBytes": 72910912,
-  "notes": "v0.41.1 (Build 48): Wired live Fighting Stage Main Menu draw pass directly into Renderer::render() and restored double-sided rendering for Fighting Stage, Range 37, and all 6 new combat arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold); walk-around strictly unarmed lobby; NOVA modes (TDM, Relay, Surge), 3 primaries, 3 suits, 8 zero-green/zero-pink finishes, 8 emotes & 29-clip announcer; zero UI overlap; invisible walkway collision fixes; 1:1 held Katana-Axe & improved throw physics; LAN Protocol v11."
+  "sizeBytes": 56774000,
+  "notes": "v0.42.0 (Build 49): Sunset40 update — adds the new Halo Sunset Arena (12 combat maps total), upgrades all 6 arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold) to compact Sunset40 format 33002 with evening.rgb sunset cubemap sky, ground40 floor glow, and cover-protected spawns (preserving all Timber/Depot walkway fixes & shifting Scaffold Relay spawn); upgraded 15,604-tri smoothed Sunset40 Main Menu Fighting Stage with baked crevice AO & zero green; Range 37 spawn moved back behind the shooting stalls; gunfight & mode polish (M42 Lance 0.24s semi-auto trigger buffer + hair-trigger hysteresis, differentiated R18/V9/M42 mag/reload/recoil/haptics/HUD names, live 300s scoreboard match clock synced over LAN v12, Relay contested timer pause + classic map waypoints, Surge gold HUD & kill-refill cue)."
 }

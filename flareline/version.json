@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "0.27.1",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.27.1-b31/Flareline-Quest3-v0.27.1.apk",
-  "sha256": "e6540c5ce73bd7c76b008cc57936e7a03d3c41015844bf63f42aacdfffa11bb5",
+  "versionCode": 32,
+  "versionName": "0.28.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.28-b32/Flareline-Quest3-v0.28.apk",
+  "sha256": "cff9fae6a08ed4265edf8c9a152eba63d59d81c584213cebceeee2d5cfd3f2fd",
   "minSdk": 32,
-  "sizeBytes": 8714529,
-  "notes": "Hosted LAN matches are now human-only with no bots."
+  "sizeBytes": 8813321,
+  "notes": "Polish & Feel Update: tactical radio announcer voice lines, 2.2s end-of-match slow-mo, 5-stage physical reload with dropped magazines, always-visible left arm & wrist health bar, upgraded arm IK, responsive K9 rapid fire, in-game combat music, split weapon & operator skins, and EMP/LAN fixes."
 }

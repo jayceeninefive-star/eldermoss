@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "0.33.1",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.33.1-b39/Flareline-Quest3-v0.33.1.apk",
-  "sha256": "8735bad7eb4e26a80962b82a8b7f26c361d55c69d65dcd162dfd093864655650",
+  "versionCode": 40,
+  "versionName": "0.34.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.34-b40/Flareline-Quest3-v0.34.apk",
+  "sha256": "f52702ac1d0998265a170927244d6ee7d5a6cc3ad52f54313eaae6c5a2dab4f7",
   "minSdk": 32,
-  "sizeBytes": 9322502,
-  "notes": "v0.33.1 (Build 39): Synced Terminal visuals 1:1 with updated collision (exact yaw-rotated mid-arena pillars + 3 tight inscribed collision slices each, zero ghost walls), fixed all 4 cross-team Terminal spawn sightlines (0/25 LoS at 1.6m; 0/36 on Stomping Grounds), and added clean dedicated FFA pads on Terminal and Stomping Grounds."
+  "sizeBytes": 10469455,
+  "notes": "v0.34.0 (Build 40): Added Warp Acres (1:1 suburban street CQB, 104.5 x 74.1 m, 79,136 visible tris + 14,181 shadow casters in FMAP v2) as the active in-game arena while keeping all 5 earlier maps intact; restyled the Pause Menu 1:1 to match the Victory/Defeat AAA tactical card; raised hitscan (130 m), hit-volume (140 m), bot nav grid (145x105 @ 0.75 m), and LAN bounds (±56 x ±40 m, 85 m events)."
 }

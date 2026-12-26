@@ -1,9 +1,9 @@
 {
-  "versionCode": 42,
-  "versionName": "0.36.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.36-b42/Flareline-Quest3-v0.36.apk",
-  "sha256": "184fa40dad65d0501c4a62e4b6a4a334814a960f9c931bc322695bfaa5fc2b74",
+  "versionCode": 43,
+  "versionName": "0.37.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.37-b43/Flareline-Quest3-v0.37.apk",
+  "sha256": "8fc85f0faf61d0d08a3d17cccc8d205786f1f707aa7eef2a46f379cc53f0c611",
   "minSdk": 32,
-  "sizeBytes": 136772813,
-  "notes": "v0.36.0 (Build 42): New Range Lobby / Main Menu environment (illuminated indoor tactical firing range with clear sightlines to the main menu, operator pedestal, and emote wheel) and new Miniature full-detail tabletop 3v3 combat arena (2,028 collision proxies, 4,984 nav nodes, 239 native textures) as the active 3v3 TDM, FFA, and LAN map. All 6 earlier maps preserved intact in-engine alongside Operator Emotes, articulated hands, and all v0.35 polish fixes."
+  "sizeBytes": 11747534,
+  "notes": "v0.37.0 (Build 43): Restored 5 combat arenas (Cargo, Concourse, Terminal, Dust Yard, Stomping Grounds) across Lobby, 3v3 TDM, LAN Host/Join, and Pause Switch Map; added playable Shooting Range Practice Mode selectable from the Main Menu with 5 stationary resetting target dummies; removed Miniature for a lean 11.20 MB APK and fast Quest 3S startup."
 }

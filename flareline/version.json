@@ -1,9 +1,9 @@
 {
-  "versionCode": 50,
-  "versionName": "0.43.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.43-b50/Flareline-Quest3-v0.43.apk",
-  "sha256": "5770aa5ac8092b346bb3ff9fbc0ddbed2b73173dc84e0391664cb4b67483a381",
+  "versionCode": 51,
+  "versionName": "0.44.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.44-b51/Flareline-Quest3-v0.44.apk",
+  "sha256": "6b4bbd01efac8ddebe5bdc8edc82b8dac9c8efcd57ac8d0dfcf258c3901d6bf2",
   "minSdk": 32,
-  "sizeBytes": 56921126,
-  "notes": "v0.43.0 (Build 50): Fixed invisible M42 Lance & V9 weapons in-match and Range Practice; upgraded 2-tier chamfered octagonal Lobby Operator Platform with 5x sharper inner deck & 0.000m boot grounding; sculpted 5-finger tactical operator gloves & natural contrapposto idle poses; smooth one-shot 3rd-person emote camera in-match & Range (wall-clamped, auto-returns to 1st person); fixed EMP mid-air floor hit from high ground; silky-smooth Snap-Weld ADS spring & crisp collimated 2.5 MOA red dot optic; fixed Katana-Axe blade axis, throw lever arm, forward spin & teammate pass-through; sharper arena floors with anisotropic filtering; removed Halo (11 combat maps), clamped all menu text inside borders, and locked menus to laser point-and-click."
+  "sizeBytes": 56937510,
+  "notes": "v0.44.0 (Build 51): Fixed local emote LOD crash & invisible operator; fixed Double-Grip Emote Wheel vs EMP/Katana collision & frame-1 instant-cancel; comfort-safe locked front-3/4 3rd-person emote camera with full frustum culling; restored Lobby & Post-Match Squad Stage emotes with clickable Replay/Lobby buttons; live-match LAN emote sync (Protocol v13); restored crisp Quest 3S Red Dot visibility & zero-snap ADS release; aligned Katana-Axe preview arc; added L3 In-Game Weapon Inspect, Physical Off-Hand VR Punch/Jab Melee (50 HP, 2-hit KO), smooth 1st-person weapon movement flow, and upgraded rippled cyan EMP pulse + stun countdown HUD."
 }

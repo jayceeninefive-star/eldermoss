@@ -1,9 +1,0 @@
-{
-  "versionCode": 53,
-  "versionName": "0.46.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.46-b53/Flareline-Quest3-v0.46.apk",
-  "sha256": "4ff17583071d34ac7a25c78254594e2dc1bc24f91a45d0d9e23005c18290fc4d",
-  "minSdk": 32,
-  "sizeBytes": 80514873,
-  "notes": "v0.46.0 (Build 53): Prism real-arena map banners & Operator Showcase Backdrop; behind-the-back 3P emote camera with 5-ray anti-clipping whiskers & wider 0.35s double-grip wheel window; 4 custom-mastered Quest 3S Lobby & Combat music tracks with seamless loops & restored NOVA match announcer audio; palmar inner-wrist 10-segment health LED; torso-anchored arm IK overhaul; Quest 3S GL state caching & zero-allocation Lobby UI."
-}

@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "0.45.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.45-b52/Flareline-Quest3-v0.45.apk",
-  "sha256": "ed3581dd280767c4aa9094f8307ec4b161134e4f838887962c6b7d6994dc63e4",
+  "versionCode": 53,
+  "versionName": "0.46.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.46-b53/Flareline-Quest3-v0.46.apk",
+  "sha256": "4ff17583071d34ac7a25c78254594e2dc1bc24f91a45d0d9e23005c18290fc4d",
   "minSdk": 32,
-  "sizeBytes": 65818060,
-  "notes": "v0.45.0 (Build 52): Vista 0.42.1 Arena Overhaul — all 6 combat arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold) expanded 1.10x–1.19x with new waist-high cover, overhead props, balanced Relay routes, baked 256×256×32 RG8 3D light volume, and 1024² ground lighting with contact shadows; FightingStage Operator Platform preserved; crisper Quest 3S Red Dot outer ring; LAN Protocol v14; punch KO throwable fix; includes all v0.44 emote, 3P camera, L3 Weapon Inspect, and VR Punch Melee upgrades."
+  "sizeBytes": 80514873,
+  "notes": "v0.46.0 (Build 53): Prism real-arena map banners & Operator Showcase Backdrop; behind-the-back 3P emote camera with 5-ray anti-clipping whiskers & wider 0.35s double-grip wheel window; 4 custom-mastered Quest 3S Lobby & Combat music tracks with seamless loops & restored NOVA match announcer audio; palmar inner-wrist 10-segment health LED; torso-anchored arm IK overhaul; Quest 3S GL state caching & zero-allocation Lobby UI."
 }

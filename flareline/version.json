@@ -1,9 +1,9 @@
 {
-  "versionCode": 51,
-  "versionName": "0.44.0",
-  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.44-b51/Flareline-Quest3-v0.44.apk",
-  "sha256": "6b4bbd01efac8ddebe5bdc8edc82b8dac9c8efcd57ac8d0dfcf258c3901d6bf2",
+  "versionCode": 52,
+  "versionName": "0.45.0",
+  "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.45-b52/Flareline-Quest3-v0.45.apk",
+  "sha256": "e02c4d0b08e53ddcb4a93c0af568299b90dc778cf296778d8de5228db6a5c02d",
   "minSdk": 32,
-  "sizeBytes": 56937510,
-  "notes": "v0.44.0 (Build 51): Fixed local emote LOD crash & invisible operator; fixed Double-Grip Emote Wheel vs EMP/Katana collision & frame-1 instant-cancel; comfort-safe locked front-3/4 3rd-person emote camera with full frustum culling; restored Lobby & Post-Match Squad Stage emotes with clickable Replay/Lobby buttons; live-match LAN emote sync (Protocol v13); restored crisp Quest 3S Red Dot visibility & zero-snap ADS release; aligned Katana-Axe preview arc; added L3 In-Game Weapon Inspect, Physical Off-Hand VR Punch/Jab Melee (50 HP, 2-hit KO), smooth 1st-person weapon movement flow, and upgraded rippled cyan EMP pulse + stun countdown HUD."
+  "sizeBytes": 65818060,
+  "notes": "v0.45.0 (Build 52): Vista 0.42.1 Arena Overhaul — all 6 combat arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold) expanded 1.10x–1.19x with new waist-high cover, overhead props, balanced Relay routes, baked 256×256×32 RG8 3D light volume, and 1024² ground lighting with contact shadows; FightingStage Operator Platform preserved; crisper Quest 3S Red Dot outer ring; LAN Protocol v14; punch KO throwable fix; includes all v0.44 emote, 3P camera, L3 Weapon Inspect, and VR Punch Melee upgrades."
 }

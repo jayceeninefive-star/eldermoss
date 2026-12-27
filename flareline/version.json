@@ -2,7 +2,7 @@
   "versionCode": 52,
   "versionName": "0.45.0",
   "apkUrl": "https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.45-b52/Flareline-Quest3-v0.45.apk",
-  "sha256": "e02c4d0b08e53ddcb4a93c0af568299b90dc778cf296778d8de5228db6a5c02d",
+  "sha256": "ed3581dd280767c4aa9094f8307ec4b161134e4f838887962c6b7d6994dc63e4",
   "minSdk": 32,
   "sizeBytes": 65818060,
   "notes": "v0.45.0 (Build 52): Vista 0.42.1 Arena Overhaul — all 6 combat arenas (Junction, Bazaar, Timber, Drill, Depot, Scaffold) expanded 1.10x–1.19x with new waist-high cover, overhead props, balanced Relay routes, baked 256×256×32 RG8 3D light volume, and 1024² ground lighting with contact shadows; FightingStage Operator Platform preserved; crisper Quest 3S Red Dot outer ring; LAN Protocol v14; punch KO throwable fix; includes all v0.44 emote, 3P camera, L3 Weapon Inspect, and VR Punch Melee upgrades."

@@ -676,3 +676,35 @@ a.hub-card:hover .hub-art {
     align-items: flex-start;
   }
 }
+
+/* Holdfast 1-click download card */
+.hub-pill-holdfast {
+  border-color: rgba(249, 115, 22, 0.55);
+  color: #fdba74;
+}
+.hub-caption-holdfast {
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.hub-dl {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #f97316;
+  color: #1a0d04;
+  font-weight: 800;
+  font-size: 0.88rem;
+  letter-spacing: 0.01em;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.38);
+}
+.hub-dl:hover, .hub-dl:focus-visible {
+  background: #fb923c;
+  color: #1a0d04;
+}

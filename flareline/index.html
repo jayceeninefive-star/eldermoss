@@ -91,7 +91,9 @@
 
     <header id="top" class="store-hero">
       <div class="hero-backdrop" aria-hidden="true">
-        <img src="/flareline/media/sunset-lobby.webp" srcset="/flareline/media/sunset-lobby-640.webp 640w, /flareline/media/sunset-lobby.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="eager" decoding="sync" fetchpriority="high">
+        <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="auto" poster="/flareline/media/gameplay-poster.webp" width="1280" height="720">
+          <source src="/flareline/media/flareline-gameplay.mp4" type="video/mp4">
+        </video>
         <div class="hero-backdrop-scrim"></div>
       </div>
 
@@ -135,13 +137,17 @@
           <dl class="info-kv">
             <dt>Publisher</dt><dd>xKronos (xKronosYT)</dd>
             <dt>Version</dt><dd>0.46.0 · Build 53</dd>
-            <dt>Download Size</dt><dd>54.30 MB</dd>
+            <dt>Download Size</dt><dd>76.79 MB</dd>
             <dt>Platforms</dt><dd>Meta Quest 3 / 3S</dd>
             <dt>Modes</dt><dd>3v3 TDM · FFA · Local LAN</dd>
             <dt>Signed By</dt><dd>CN=xKronosYT</dd>
           </dl>
         </aside>
       </div>
+      <button type="button" id="hero-sound-btn" class="hero-sound-btn" aria-pressed="false" aria-label="Unmute hero video">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9.5 9.5 0 0 1 0 14"/></svg>
+        <span class="hero-sound-label">Muted</span>
+      </button>
     </header>
 
     <main id="main" class="wrap" tabindex="-1">
@@ -149,21 +155,10 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Media Showcase</p>
-            <h2 id="media-title" class="section-title">Gameplay Video &amp; Featured Photos</h2>
+            <h2 id="media-title" class="section-title">Featured Photos</h2>
           </div>
-          <p class="section-sub">Watch live gameplay or click any photo to inspect full resolution.</p>
+          <p class="section-sub">Click any photo to inspect full resolution.</p>
         </div>
-
-        <figure class="media-video-card">
-          <video controls playsinline preload="metadata" poster="/flareline/media/gameplay-poster.webp" width="1280" height="720">
-            <source src="/flareline/media/flareline-gameplay.mp4" type="video/mp4">
-            Your browser does not support HTML5 video.
-          </video>
-          <figcaption class="media-video-caption">
-            <span>Flareline VR · Live Gameplay Clip</span>
-            <span class="media-video-badge">720p · Meta Quest 3 / 3S</span>
-          </figcaption>
-        </figure>
 
         <div class="shots" role="list">
           <figure class="shot" role="listitem">
@@ -383,5 +378,6 @@
         </div>
       </div>
     </div>
+    <script src="/flareline/hero-video.js" defer></script>
   </body>
 </html>

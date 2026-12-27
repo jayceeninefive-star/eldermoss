@@ -1,0 +1,34 @@
+/* Homepage — Flareline spotlight & catalog card in the Pulse v0.57 palette. Scoped; other cards untouched. */
+.spotlight-card {
+  border-color: rgba(157, 88, 255, 0.42);
+  background: #16122b;
+  box-shadow: var(--shadow), 0 0 0 1px rgba(226, 164, 255, 0.08) inset;
+}
+.spotlight-card:hover, .spotlight-card:focus-visible {
+  border-color: rgba(226, 164, 255, 0.62);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65), 0 0 32px rgba(157, 88, 255, 0.28);
+}
+.spotlight-scrim {
+  background:
+    linear-gradient(180deg, rgba(13, 9, 33, 0.12) 0%, rgba(13, 9, 33, 0.42) 48%, rgba(13, 9, 33, 0.94) 100%),
+    linear-gradient(90deg, rgba(13, 9, 33, 0.6) 0%, transparent 60%);
+}
+.spotlight-badge {
+  background: rgba(13, 9, 33, 0.78);
+  border-color: rgba(226, 164, 255, 0.5);
+  color: #f4e7ff;
+}
+.spotlight-platform {
+  background: rgba(33, 25, 52, 0.8);
+  border-color: rgba(157, 88, 255, 0.42);
+  color: #efe9ff;
+}
+.spotlight-sub { color: #cfc9e8; }
+.spotlight-arrow { background: linear-gradient(135deg, #9d58ff 0%, #6a38cf 100%); }
+
+.hub-card-flare { border-color: rgba(157, 88, 255, 0.4); }
+.hub-pill-flare { border-color: rgba(226, 164, 255, 0.5); color: #f4e7ff; background: rgba(13, 9, 33, 0.78); }
+
+/* Stack the spotlight title and subtitle (they are inline spans). */
+.spotlight-title, .spotlight-sub { display: block; }
+.spotlight-lockup > span { min-width: 0; }

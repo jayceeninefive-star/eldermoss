@@ -177,8 +177,8 @@ code {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center center;
-  opacity: 0.72;
+  object-position: 60% 42%;
+  opacity: 0.78;
   filter: saturate(1.08) contrast(1.05);
 }
 
@@ -186,8 +186,25 @@ code {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(5, 9, 20, 0.96) 0%, rgba(5, 9, 20, 0.84) 34%, rgba(5, 9, 20, 0.42) 64%, rgba(5, 9, 20, 0.18) 100%),
-    linear-gradient(0deg, #050914 0%, rgba(5, 9, 20, 0.62) 22%, rgba(5, 9, 20, 0.08) 58%, rgba(5, 9, 20, 0.45) 100%);
+    linear-gradient(90deg, #050914 0%, rgba(5, 9, 20, 0.88) 30%, rgba(5, 9, 20, 0.36) 62%, rgba(5, 9, 20, 0.18) 100%),
+    linear-gradient(180deg, rgba(5, 9, 20, 0.50) 0%, rgba(5, 9, 20, 0.08) 32%, rgba(5, 9, 20, 0.14) 68%, #050914 100%),
+    radial-gradient(ellipse at 64% 44%, transparent 32%, rgba(5, 9, 20, 0.52) 100%);
+}
+
+@media (max-width: 768px) {
+  .hero-backdrop img,
+  .hero-backdrop video.hero-video {
+    object-position: 54% 38%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-backdrop video.hero-video {
+    display: none;
+  }
+  .hero-backdrop {
+    background: url("/flareline/media/gameplay-poster.webp") 60% 42% / cover no-repeat;
+  }
 }
 
 .hero-sound-btn {

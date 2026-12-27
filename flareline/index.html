@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Flareline VR (v0.46.0) · Meta Quest 3 / 3S Store Page · xKronos</title>
     <meta name="description" content="Download Flareline VR v0.46.0 for Meta Quest 3 and Quest 3S by xKronos Studio: 120 Hz native OpenXR shooter, Snap-Weld ADS, articulated hands and full arms, tactical throwables, Solo Bots, and LAN Multiplayer.">
@@ -14,14 +14,14 @@
     <meta property="og:url" content="https://xkronos.co/flareline/">
     <meta property="og:title" content="Flareline VR (v0.46.0) · Meta Quest 3 / 3S · xKronos">
     <meta property="og:description" content="120 Hz native VR arena shooter for Meta Quest 3 / 3S with Snap-Weld ADS, articulated hands and full arms, 4-tier killstreak FX, tactical radio announcer, Solo Bots, and LAN Multiplayer.">
-    <meta property="og:image" content="https://xkronos.co/flareline/gallery/og-v24.jpg?v=34">
+    <meta property="og:image" content="https://xkronos.co/flareline/media/og-flareline.jpg?v=47">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Flareline VR Lobby and sunset combat arena for Meta Quest 3 / 3S">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Flareline VR (v0.46.0) · Meta Quest 3 / 3S · xKronos">
     <meta name="twitter:description" content="120 Hz native VR arena shooter for Meta Quest 3 / 3S with Snap-Weld ADS, Solo Bots, and LAN Multiplayer.">
-    <meta name="twitter:image" content="https://xkronos.co/flareline/gallery/og-v24.jpg?v=34">
+    <meta name="twitter:image" content="https://xkronos.co/flareline/media/og-flareline.jpg?v=47">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,7 +59,7 @@
     <link rel="icon" type="image/png" sizes="64x64" href="/flareline/favicon-64.png?v=34">
     <link rel="shortcut icon" type="image/png" href="/flareline/favicon-64.png?v=34">
     <link rel="apple-touch-icon" sizes="180x180" href="/flareline/apple-touch-icon.png?v=34">
-    <link rel="preload" as="image" href="/flareline/gallery/lobby-v24.webp" imagesrcset="/flareline/gallery/lobby-v24-640.webp 640w, /flareline/gallery/lobby-v24.webp 1600w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="/flareline/media/sunset-lobby.webp" imagesrcset="/flareline/media/sunset-lobby-640.webp 640w, /flareline/media/sunset-lobby.webp 1600w" imagesizes="100vw" fetchpriority="high">
     <link rel="stylesheet" href="/flareline/flareline.css?v=34">
   </head>
   <body>
@@ -91,7 +91,7 @@
 
     <header id="top" class="store-hero">
       <div class="hero-backdrop" aria-hidden="true">
-        <img src="/flareline/gallery/lobby-v24.webp" srcset="/flareline/gallery/lobby-v24-640.webp 640w, /flareline/gallery/lobby-v24.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="eager" decoding="sync" fetchpriority="high">
+        <img src="/flareline/media/sunset-lobby.webp" srcset="/flareline/media/sunset-lobby-640.webp 640w, /flareline/media/sunset-lobby.webp 1600w" sizes="100vw" alt="" width="1600" height="900" loading="eager" decoding="sync" fetchpriority="high">
         <div class="hero-backdrop-scrim"></div>
       </div>
 
@@ -149,46 +149,39 @@
         <div class="section-head">
           <div>
             <p class="section-kicker">Media Showcase</p>
-            <h2 id="media-title" class="section-title">In-Engine Captures</h2>
+            <h2 id="media-title" class="section-title">Gameplay Video &amp; Featured Photos</h2>
           </div>
-          <p class="section-sub">Click any capture to inspect full resolution.</p>
+          <p class="section-sub">Watch live gameplay or click any photo to inspect full resolution.</p>
         </div>
+
+        <figure class="media-video-card">
+          <video controls playsinline preload="metadata" poster="/flareline/media/gameplay-poster.webp" width="1280" height="720">
+            <source src="/flareline/media/flareline-gameplay.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+          <figcaption class="media-video-caption">
+            <span>Flareline VR · Live Gameplay Clip</span>
+            <span class="media-video-badge">720p · Meta Quest 3 / 3S</span>
+          </figcaption>
+        </figure>
 
         <div class="shots" role="list">
           <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-lobby" aria-label="Enlarge: Lobby + Violet Nova Operator">
-              <img src="/flareline/gallery/lobby-v24.webp" srcset="/flareline/gallery/lobby-v24-640.webp 640w, /flareline/gallery/lobby-v24.webp 1600w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline slanted dark-navy Lobby with cobalt-blue and gold accents and the Violet Nova operator on the pedestal" width="1600" height="900" loading="lazy" decoding="async">
-              <figcaption>Lobby · Operator Pedestal</figcaption>
+            <a class="shot-link" href="#view-pistol" aria-label="Enlarge: Breakwater · Purple Flame Pistol Skin">
+              <img src="/flareline/media/breakwater-pistol.webp" srcset="/flareline/media/breakwater-pistol-640.webp 640w, /flareline/media/breakwater-pistol.webp 1600w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline VR purple flame pistol weapon skin on Breakwater arena" width="1600" height="900" loading="lazy" decoding="async">
+              <figcaption>Breakwater · Purple Flame Pistol</figcaption>
             </a>
           </figure>
           <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-terminal" aria-label="Enlarge: Terminal · Sunset Tarmac">
-              <img src="/flareline/gallery/terminal-v24.webp" srcset="/flareline/gallery/terminal-v24-640.webp 640w, /flareline/gallery/terminal-v24.webp 1280w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline Terminal map: sunset airport tarmac with palms, gate buildings, and tactical cover" width="1280" height="720" loading="lazy" decoding="async">
-              <figcaption>Terminal · Sunset Tarmac</figcaption>
+            <a class="shot-link" href="#view-rifle" aria-label="Enlarge: Galaxy Fire Rifle Skin">
+              <img src="/flareline/media/galaxy-fire-rifle.webp" srcset="/flareline/media/galaxy-fire-rifle-640.webp 640w, /flareline/media/galaxy-fire-rifle.webp 1600w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline VR galaxy fire rifle weapon skin in first-person view" width="1600" height="900" loading="lazy" decoding="async">
+              <figcaption>Galaxy Fire · Rifle Showcase</figcaption>
             </a>
           </figure>
           <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-cargo" aria-label="Enlarge: Cargo · Coastal Shipyard">
-              <img src="/flareline/gallery/cargo-v24.webp" srcset="/flareline/gallery/cargo-v24-640.webp 640w, /flareline/gallery/cargo-v24.webp 1280w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline Cargo map: coastal harbor shipyard with painted containers and forklift cover" width="1280" height="720" loading="lazy" decoding="async">
-              <figcaption>Cargo · Coastal Shipyard</figcaption>
-            </a>
-          </figure>
-          <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-concourse" aria-label="Enlarge: Concourse · Glass Atrium">
-              <img src="/flareline/gallery/concourse-v24.webp" srcset="/flareline/gallery/concourse-v24-640.webp 640w, /flareline/gallery/concourse-v24.webp 1280w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline Concourse map: glass-roof transit atrium with suspended airliner and departures boards" width="1280" height="720" loading="lazy" decoding="async">
-              <figcaption>Concourse · Glass Atrium</figcaption>
-            </a>
-          </figure>
-          <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-derrick" aria-label="Enlarge: Derrick · Desert Refinery">
-              <img src="/flareline/gallery/derrick-v24.webp" srcset="/flareline/gallery/derrick-v24-640.webp 640w, /flareline/gallery/derrick-v24.webp 1280w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline Derrick map: desert refinery with RIG 04 tower, striped stairs, and storage tanks" width="1280" height="720" loading="lazy" decoding="async">
-              <figcaption>Derrick · Desert Refinery</figcaption>
-            </a>
-          </figure>
-          <figure class="shot" role="listitem">
-            <a class="shot-link" href="#view-skins" aria-label="Enlarge: Weapon Skins &amp; Match HUD">
-              <img src="/flareline/gallery/skins-v24.webp" srcset="/flareline/gallery/skins-v24-640.webp 640w, /flareline/gallery/skins-v24.webp 1280w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline Cyan Nebula and Lava Magma weapon skins in inspect and first-person views with tactical match HUD" width="1280" height="720" loading="lazy" decoding="async">
-              <figcaption>Weapon Skins &amp; Tactical HUD</figcaption>
+            <a class="shot-link" href="#view-lobby" aria-label="Enlarge: Sunset Lobby Showcase">
+              <img src="/flareline/media/sunset-lobby.webp" srcset="/flareline/media/sunset-lobby-640.webp 640w, /flareline/media/sunset-lobby.webp 1600w" sizes="(min-width: 60rem) 24rem, 92vw" alt="Flareline VR sunset lobby showcase with operator stage" width="1600" height="900" loading="lazy" decoding="async">
+              <figcaption>Sunset Lobby · Operator Stage</figcaption>
             </a>
           </figure>
         </div>
@@ -528,3 +521,56 @@
                   <td class="prev-ver">v0.21.0</td>
                   <td class="prev-date">Dec 25, 2026</td>
                   <td class="prev-notes">Core combat, Snap-Weld ADS, and early 4-map arena playtest.</td>
+                  <td class="prev-dl-cell"><a class="prev-dl" href="https://github.com/jayceeninefive-star/eldermoss/releases/download/flareline-v0.21-b23/Flareline-Quest3-v0.21.apk" download="Flareline-Quest3-v0.21.apk">Download v0.21.0 APK</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-inner">
+        <span>Flareline VR · Built by xKronosYT · xKronos Studio</span>
+        <div class="foot-links">
+          <a href="/">xKronos Hub</a>
+          <a href="/questcraft/">QuestCraft 26.4</a>
+          <a href="/eldermoss/">Eldermoss</a>
+          <a href="https://youtube.com/@xkronosyt" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="/flareline/privacy.html">Privacy</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="view-pistol" class="lightbox" role="dialog" aria-modal="true" aria-label="Breakwater Purple Flame Pistol">
+      <div class="lightbox-inner">
+        <img src="/flareline/media/breakwater-pistol.webp" alt="Flareline VR purple flame pistol weapon skin on Breakwater arena" width="1600" height="900">
+        <div class="lightbox-bar">
+          <span>Breakwater · Purple Flame Pistol</span>
+          <a class="lightbox-close" href="#media">Close</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="view-rifle" class="lightbox" role="dialog" aria-modal="true" aria-label="Galaxy Fire Rifle Showcase">
+      <div class="lightbox-inner">
+        <img src="/flareline/media/galaxy-fire-rifle.webp" alt="Flareline VR galaxy fire rifle weapon skin in first-person view" width="1600" height="900">
+        <div class="lightbox-bar">
+          <span>Galaxy Fire · Rifle Showcase</span>
+          <a class="lightbox-close" href="#media">Close</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="view-lobby" class="lightbox" role="dialog" aria-modal="true" aria-label="Sunset Lobby Showcase">
+      <div class="lightbox-inner">
+        <img src="/flareline/media/sunset-lobby.webp" alt="Flareline VR sunset lobby showcase with operator stage" width="1600" height="900">
+        <div class="lightbox-bar">
+          <span>Sunset Lobby · Operator Stage</span>
+          <a class="lightbox-close" href="#media">Close</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -3,123 +3,249 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#070d1b">
-    <title>Flareline VR Privacy Policy · xKronos</title>
-    <meta name="description" content="Privacy Policy for Flareline VR on Meta Quest 3 and Quest 3S by xKronosYT / xKronos.">
+    <meta name="theme-color" content="#100d18">
+    <title>Flareline Privacy Policy · xKronos</title>
+    <meta name="description" content="Privacy Policy for Flareline on Meta Quest 3 and Quest 3S by xKronos / xKronosYT.">
     <link rel="canonical" href="https://xkronos.co/flareline/privacy.html">
     <link rel="icon" type="image/svg+xml" href="/flareline/store/logo.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/flareline/store/favicon-64.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/flareline/store/apple-touch-icon.png">
     <style>
-      :root {
-        --bg: #070d1b;
-        --card: rgba(13, 24, 48, 0.84);
-        --border: rgba(66, 138, 255, 0.28);
-        --text: #eef4ff;
-        --muted: #a4b8dc;
-        --accent: #3888ff;
-        --gold: #f4c552;
-      }
+      @font-face { font-family: "Inter"; src: url("/flareline/store/inter.woff") format("woff"); font-weight: 100 900; font-style: normal; font-display: swap; }
+      @font-face { font-family: "Anton"; src: url("/flareline/store/anton.woff") format("woff"); font-weight: 400; font-style: normal; font-display: swap; }
+      :root { color-scheme: dark; --bg: #100d18; --panel: #1b1626; --line: #30283f; --text: #f3eff8; --muted: #b3aabd; --accent: #c4a5ff; --purple: #7c3aed; }
       * { box-sizing: border-box; }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        background: radial-gradient(circle at 20% 0%, #10244e 0%, var(--bg) 55%);
-        color: var(--text);
-        line-height: 1.65;
+      html { scroll-behavior: smooth; }
+      body { margin: 0; background: radial-gradient(ellipse at 50% 0%, #261446 0%, var(--bg) 520px); color: var(--text); font-family: Inter, Arial, sans-serif; font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
+      img { display: block; max-width: 100%; height: auto; }
+      a { color: var(--accent); text-underline-offset: 3px; }
+      a:hover { color: #fff8e7; }
+      ::selection { background: var(--purple); color: #fff; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      .skip { position: fixed; top: -80px; left: 16px; z-index: 20; padding: 10px 16px; background: var(--panel); }
+      .skip:focus { top: 12px; }
+      .bar { border-bottom: 1px solid var(--line); background: rgba(16,13,24,.96); }
+      .bar-inner, main { width: min(100% - 40px, 800px); margin-inline: auto; }
+      .bar-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; font-family: Anton, Impact, sans-serif; font-size: 22px; letter-spacing: .04em; line-height: 1; color: #fff8e7; text-decoration: none; }
+      .brand img { border-radius: 7px; }
+      .back { font-size: 14px; font-weight: 600; text-decoration: none; }
+      main { padding: 48px 0 56px; }
+      h1 { margin: 0 0 12px; font-family: Anton, Impact, sans-serif; font-weight: 400; font-size: clamp(40px, 8vw, 64px); line-height: 1.05; letter-spacing: .015em; text-transform: uppercase; color: #fff8e7; }
+      .updated { margin: 0 0 28px; color: var(--muted); font-size: 14px; }
+      p { margin: 0 0 14px; }
+      h2 { margin: 0 0 14px; font-size: 23px; line-height: 1.3; letter-spacing: -.02em; color: #fff8e7; }
+      h3 { margin: 22px 0 8px; font-size: 17px; line-height: 1.4; color: var(--accent); }
+      ul, ol { margin: 0 0 14px; padding-left: 22px; }
+      li { margin: 0 0 9px; padding-left: 3px; }
+      li::marker { color: var(--accent); }
+      nav.toc { margin: 24px 0 8px; padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+      nav.toc p { font-weight: 650; margin-bottom: 8px; }
+      nav.toc ol { margin: 0; columns: 2; column-gap: 40px; font-size: 14px; }
+      nav.toc li { break-inside: avoid; margin-bottom: 4px; }
+      section { margin-top: 36px; padding-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+      .contact { margin-bottom: 14px; padding: 18px 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+      .contact p:last-child { margin: 0; }
+      footer { border-top: 1px solid var(--line); background: var(--panel); color: var(--muted); font-size: 14px; }
+      .footer-inner { width: min(100% - 40px, 800px); margin-inline: auto; padding: 28px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+      footer p { margin: 8px 0 0; }
+      footer .brand { font-size: 18px; }
+      .footer-links { display: flex; gap: 20px; }
+      @media (max-width: 600px) {
+        .bar-inner, main, .footer-inner { width: calc(100% - 32px); }
+        .bar-inner { min-height: 60px; }
+        main { padding: 30px 0 40px; }
+        nav.toc { padding: 16px 18px; }
+        nav.toc ol { columns: 1; }
+        section { margin-top: 28px; padding-top: 26px; }
+        h2 { font-size: 21px; }
+        ul, ol { padding-left: 20px; }
+        .contact { padding: 16px; }
       }
-      .wrap {
-        max-width: 780px;
-        margin: 0 auto;
-        padding: 40px 20px 64px;
-      }
-      .top {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 28px;
-      }
-      .brand {
-        font-weight: 700;
-        letter-spacing: 0.04em;
-        color: var(--gold);
-        text-decoration: none;
-      }
-      .back {
-        color: var(--accent);
-        text-decoration: none;
-        font-weight: 600;
-      }
-      .back:hover { text-decoration: underline; }
-      .card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 18px;
-        padding: 32px 28px;
-        backdrop-filter: blur(14px);
-      }
-      h1 {
-        margin: 0 0 8px;
-        font-size: 1.9rem;
-        letter-spacing: -0.02em;
-      }
-      .updated {
-        margin: 0 0 24px;
-        color: var(--muted);
-        font-size: 0.92rem;
-      }
-      h2 {
-        margin: 24px 0 8px;
-        font-size: 1.15rem;
-        color: var(--gold);
-      }
-      p, li { color: var(--text); }
-      ul { padding-left: 20px; }
-      a { color: var(--accent); }
-      footer {
-        margin-top: 28px;
-        text-align: center;
-        color: var(--muted);
-        font-size: 0.9rem;
-      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
   </head>
   <body>
-    <div class="wrap">
-      <div class="top">
-        <a class="brand" href="/flareline/">FLARELINE VR</a>
-        <a class="back" href="/flareline/">← Back to Flareline</a>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="bar">
+      <div class="bar-inner">
+        <a class="brand" href="/"><img src="/flareline/store/logo.svg" width="30" height="30" alt=""><span>FLARELINE</span></a>
+        <a class="back" href="/">← Back to Flareline</a>
       </div>
-      <main class="card">
-        <h1>Privacy Policy</h1>
-        <p class="updated">Effective Date: December 25, 2026 · Developer: xKronos / xKronosYT</p>
+    </header>
+    <main id="main">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 28, 2026 · Developer: xKronos / xKronosYT</p>
 
-        <p>Flareline VR ("Flareline") is a standalone virtual reality tactical shooter for Meta Quest 3 and Meta Quest 3S. We respect your privacy and built Flareline to run locally on your headset without tracking you.</p>
+      <p>Flareline is a virtual reality shooter for Meta Quest 3 and Meta Quest 3S, developed and published by xKronos / xKronosYT ("xKronos", "we", "us"). This policy explains what information we collect through the Flareline game and this website, how we use and share it, how long we keep it, and the choices you have. xKronos is responsible for the personal information described here.</p>
 
-        <h2>1. Data We Do Not Collect</h2>
+      <nav class="toc" aria-label="Contents">
+        <p>Contents</p>
+        <ol>
+          <li><a href="#collect">Information we collect</a></li>
+          <li><a href="#modes">Offline and LAN play</a></li>
+          <li><a href="#use">How we use information</a></li>
+          <li><a href="#sharing">How we share information</a></li>
+          <li><a href="#retention">Data retention</a></li>
+          <li><a href="#rights">Your choices and rights</a></li>
+          <li><a href="#children">Children's privacy</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#international">International transfers</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ol>
+      </nav>
+
+      <section id="collect">
+        <h2>1. Information we collect</h2>
+
+        <h3>Guest and device identifiers</h3>
+        <p>When Flareline starts, it creates or reads an identifier and sign-in token generated by the game and saved on your headset. We use these to recognize your installation when you connect to our game server.</p>
+        <p>When an internet connection is available, Flareline also signs you in to Epic Online Services (EOS) Connect using an EOS device identifier. No Epic Games account is needed for this guest sign-in. For this sign-in, we send EOS the device type ("Meta Quest") and your player display name, and we receive an EOS player identifier and a sign-in token. This can happen even if you then choose to play an offline or local network match.</p>
+
+        <h3>Epic Games account sign-in</h3>
+        <p>Versions of Flareline that offer Epic Games account sign-in let you optionally sign in through Epic Account Services. You sign in on Epic's own sign-in screen, and Epic shows you the permissions requested before you agree. Flareline requests only the <strong>Basic Profile</strong> permission.</p>
+        <p>Basic Profile allows access to your Epic account identifier, display name (which may include a display name from a linked gaming account), preferred language, and related information about gaming accounts linked to your Epic account. Flareline uses your Epic account identifier to sign you in and associate you with an EOS player, and reads your display name to show who you are in lobbies and matches. We do not use the language preference or linked-account details for other purposes.</p>
+        <p>We use Epic account information only to authenticate you and to provide Flareline's online and multiplayer features. We do not request your friends list, your online presence, or the separate country permission. We never receive or store your Epic Games password or payment information.</p>
+        <p>Your headset may keep your Epic sign-in so that you stay signed in between sessions. If you skip Epic sign-in or it is unavailable, you can play as a guest.</p>
+
+        <h3>Lobbies, matchmaking, stats and leaderboards</h3>
+        <p>We use EOS Lobbies to find and join matches. A lobby contains your EOS player identifier and public lobby details such as the playlist, room code, game version compatibility, and our game server's address.</p>
+        <p>After an online match, Flareline can submit your kills, deaths, and wins, linked to your EOS player identifier, to EOS Stats. We use this information for player statistics and leaderboards, and leaderboard results such as scores may be visible to other players.</p>
+
+        <h3>Online gameplay and network data</h3>
+        <p>Online matches run through our own game server at <strong>play.xkronos.co</strong>, where the authoritative game state is managed. During online play, our server processes:</p>
         <ul>
-          <li><strong>No personal information:</strong> Flareline does not ask for, collect, store, or transmit your name, email address, phone number, location, voice, or camera data.</li>
-          <li><strong>No analytics or advertising SDKs:</strong> Flareline contains zero third-party analytics, crash-tracking, or advertising frameworks.</li>
-          <li><strong>No cloud servers or accounts:</strong> We do not operate any backend database that stores user profiles or gameplay history.</li>
+          <li>Your IP address and network port, to establish and route the connection and to limit excessive connection attempts;</li>
+          <li>Your player or device identifier, a sign-in token, and the room code, to admit you to the correct match;</li>
+          <li>Your display name and, in versions that support it, the sign-in platform associated with that name;</li>
+          <li>Real-time gameplay data needed to run the match, such as your position, movement, aim direction, height, hand positions, controller actions, equipment, health, kills, deaths, and scores.</li>
         </ul>
+        <p>When the game connects to Epic Online Services, the connection also involves standard network information, such as your IP address.</p>
+        <p>Your headset's tracking data is used to render the virtual world and your hands and to synchronize movement during multiplayer matches. We do not use it for advertising or to identify you.</p>
 
-        <h2>2. On-Device Local Storage</h2>
-        <p>Flareline saves your local gameplay preferences (selected map, weapon finish, optic dot color, dominant hand, calibration settings, and local career stats) strictly inside your headset's private app storage directory. You can clear this data at any time by uninstalling the app or clearing app storage in Meta Quest settings.</p>
+        <h3>Meta platform information</h3>
+        <p>Flareline runs on Meta Quest and uses the headset's VR tracking through Meta's platform. The standard sideloaded version does not require you to sign in with a Meta account. If you use a version that includes Meta platform features, Flareline may receive your Meta user identifier, a sign-in verification value, and entitlement, invite, and presence information to verify access, connect you to a match, and let you join or invite other players.</p>
 
-        <h2>3. Local Network (LAN) Multiplayer</h2>
-        <p>Flareline requests Android's <code>INTERNET</code> permission solely to support optional local-network (LAN) UDP multiplayer matches between headsets on your own private Wi-Fi network. Gameplay state packets travel directly between local devices and are never sent to external servers.</p>
+        <h3>Data stored on your headset and diagnostic logs</h3>
+        <p>Flareline saves your settings and preferences, such as control options, weapon appearance, and calibration, along with your career statistics and the sign-in information described above, in the app's private storage on your headset.</p>
+        <p>Flareline writes basic status and error messages to the headset's local system log to help with troubleshooting. Flareline does not automatically upload crash reports to us. If you choose to send us diagnostic information or a description of a problem, we use it to investigate and fix that problem. Your headset manufacturer or other platforms may handle crash diagnostics under their own privacy policies.</p>
 
-        <h2>4. Meta Platform Services</h2>
-        <p>When distributed through the Meta Horizon Store, Flareline may verify app entitlement through the Meta Platform SDK solely to confirm authorized access. Meta's handling of platform account information is governed by Meta's own Privacy Policy.</p>
+        <h3>Website and communications</h3>
+        <p>This website is hosted on GitHub Pages. When you visit, GitHub receives standard request information, such as your IP address, browser type, and the page requested, in order to deliver and secure the site. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub General Privacy Statement</a>. This website does not use advertising or analytics cookies or trackers.</p>
+        <p>If you email us, we receive your email address and whatever information you include in your message. We use it only to respond to you and handle your request.</p>
 
-        <h2>5. Children's Privacy</h2>
-        <p>Because Flareline collects no personal data from any user, we do not knowingly collect personal information from children.</p>
+        <h3>Information we do not collect</h3>
+        <p>Flareline does not record audio or include voice chat, and it does not collect microphone, camera, or GPS location data. We do not ask you for your real name, postal address, or payment card details.</p>
+      </section>
 
-        <h2>6. Contact</h2>
-        <p>Questions about this Privacy Policy or Flareline VR can be directed to xKronos via <a href="https://xkronos.co/flareline/">xkronos.co/flareline</a> or <a href="https://youtube.com/@xkronosyt" target="_blank" rel="noopener noreferrer">youtube.com/@xkronosyt</a>.</p>
-      </main>
-      <footer>xKronosYT · Flareline VR · <a href="/">xKronos Hub</a></footer>
-    </div>
+      <section id="modes">
+        <h2>2. Offline and LAN play</h2>
+        <p><strong>Offline matches</strong> against bots and practice sessions run on your headset. Gameplay from these matches is not sent to our game server, although your settings and career statistics are saved on your headset.</p>
+        <p><strong>Local network (LAN) matches</strong> exchange the gameplay data described above directly between headsets on your local network. Those headsets can see each other's local IP addresses and display names as part of the connection. LAN match traffic does not pass through our game server.</p>
+        <p>As described above, Flareline may still connect to EOS at startup when the headset is online, regardless of which mode you play.</p>
+      </section>
+
+      <section id="use">
+        <h2>3. How we use information</h2>
+        <ul>
+          <li>To sign you in and show your display name;</li>
+          <li>To create lobbies, find matches, and run multiplayer games;</li>
+          <li>To keep player statistics and provide leaderboards;</li>
+          <li>To remember your settings and local progress;</li>
+          <li>To protect the game and our server against abuse, cheating, and connection flooding;</li>
+          <li>To troubleshoot problems and respond to support and privacy requests; and</li>
+          <li>To comply with applicable law.</li>
+        </ul>
+        <p>Where the law requires a legal basis for processing, we process information because it is necessary to provide the game features you use, based on your consent (such as when you authorize access to your Epic account), based on our legitimate interest in keeping the game secure and working, or to meet a legal obligation.</p>
+      </section>
+
+      <section id="sharing">
+        <h2>4. How we share information</h2>
+        <p><strong>We do not show ads in Flareline, and we do not sell or rent your personal information.</strong> We do not share your personal information for targeted advertising, including with data brokers, advertising networks, or advertisers, and we do not import your Epic account information to connect you with other social services.</p>
+        <p>We share information only in the following ways:</p>
+        <ul>
+          <li><strong>Epic Games:</strong> Flareline uses Epic Online Services for guest sign-in, lobbies, stats, and leaderboards, and supports Epic Account Services for optional Epic account sign-in. We share the information described in this policy with Epic Games to provide these features. Epic's own handling of information is described in the <a href="https://www.epicgames.com/~/privacypolicy" rel="noopener noreferrer">Epic Games Privacy Policy</a>.</li>
+          <li><strong>Meta:</strong> Flareline runs on Meta Quest headsets. Versions with Meta platform features exchange the Meta information described above with Meta. Our game server may send a Meta user identifier and verification value to Meta to confirm a sign-in. See the <a href="https://www.facebook.com/privacy/policy/" rel="noopener noreferrer">Meta Privacy Policy</a>.</li>
+          <li><strong>Other players:</strong> Players in your lobby or match receive gameplay data, and your display name may be shown to them in the lobby and during matches. Leaderboard statistics may also be available to other players. In online matches, our server relays gameplay so that your public IP address is not sent to other players by the game.</li>
+          <li><strong>Service providers:</strong> Providers that host our game server and website, and the email service that handles privacy requests, process information to provide those services to us.</li>
+          <li><strong>Legal and safety reasons:</strong> We may disclose information if required by law or legal process, or when reasonably necessary to protect the safety, security, or rights of players, xKronos, or others.</li>
+        </ul>
+      </section>
+
+      <section id="retention">
+        <h2>5. Data retention</h2>
+        <ul>
+          <li><strong>Headset data:</strong> Settings, local statistics, and sign-in information remain on your headset until you clear the app's storage or uninstall Flareline, except where sign-in information is replaced or cleared earlier.</li>
+          <li><strong>Online match sessions:</strong> Our game server keeps active connection information, including IP addresses, primarily in memory. A session is released when you disconnect or shortly after your connection stops sending data. IP addresses used for connection rate limiting are removed as newer connections replace older entries in that limited list, or when the server restarts.</li>
+          <li><strong>Online player identifiers, stats and leaderboards:</strong> We keep EOS player records, match statistics, and leaderboard data for as long as needed to provide online play and track your progress, until you request deletion, or until Flareline's online services are discontinued.</li>
+          <li><strong>Epic account information:</strong> We keep Epic account information only as long as necessary to authenticate you and provide Flareline's multiplayer features, unless the law requires us to keep it longer.</li>
+          <li><strong>Emails:</strong> We keep privacy requests and support messages only as long as needed to resolve them and to keep a record that a request was handled, or as required by law.</li>
+        </ul>
+      </section>
+
+      <section id="rights">
+        <h2>6. Your choices and rights</h2>
+
+        <h3>Access, correct, export, or delete your information</h3>
+        <p>You can ask us to provide a copy of your personal information, correct it, or delete it by emailing our privacy contact at <a href="mailto:a7kfnq66@mail.grokbot.com?subject=Flareline%20privacy%20request">a7kfnq66@mail.grokbot.com</a>. Please include your Epic display name or the name you use in Flareline as a guest, and tell us what you would like us to do. Do not send us your password.</p>
+        <p>We may ask for information needed to verify that the request relates to you. For guest players, keeping Flareline installed and its data intact until we complete your request can help us identify your guest record.</p>
+        <p>When we receive a verified deletion request, or when Epic Games notifies us that you have requested deletion, we will promptly and securely delete your information held by us, including your Epic account information and the Flareline player data stored through EOS on our behalf, unless the law requires us to retain some of it. If we must retain anything, we will use it only as required by law and delete it when that requirement ends. Deleting your game data may remove your online statistics and leaderboard records.</p>
+
+        <h3>Unlink your Epic Games account</h3>
+        <p>You can withdraw Flareline's access to your Epic Games account at any time on the <a href="https://www.epicgames.com/account/connections#apps" rel="noopener noreferrer">Epic Games account connections page</a> by selecting Flareline and choosing to stop sharing data. To remove the saved sign-in from your headset, clear Flareline's app storage. Unlinking does not by itself delete information already stored; email us to request deletion.</p>
+
+        <h3>Delete local data and play without an Epic account</h3>
+        <p>You can delete data stored on your headset by clearing Flareline's storage in your Meta Quest settings or uninstalling the app. This does not delete online records, which you can remove by emailing us.</p>
+        <p>You can play as a guest, offline, or on a local network without signing in with an Epic Games account.</p>
+
+        <h3>Additional rights</h3>
+        <p>Depending on where you live, you may also have the right to restrict or object to certain processing, to receive your information in a portable format, and to withdraw consent. You will not be treated differently for exercising these rights. You may also lodge a complaint with your local data protection authority.</p>
+      </section>
+
+      <section id="children">
+        <h2>7. Children's privacy</h2>
+        <p>Flareline is not directed to children under 13 years of age (or under the age of digital consent in their country, if higher). We do not knowingly collect personal information from children under 13 in violation of the U.S. Children's Online Privacy Protection Act (COPPA) or similar laws.</p>
+        <p>If you are a parent or guardian and believe your child has provided personal information to us, email our privacy contact at <a href="mailto:a7kfnq66@mail.grokbot.com?subject=Flareline%20children%27s%20privacy%20request">a7kfnq66@mail.grokbot.com</a>. You may review that information, refuse to allow further collection or use, and request its deletion. If we learn that we have collected personal information from a child without any consent required by law, we will delete it promptly.</p>
+      </section>
+
+      <section id="security">
+        <h2>8. Security</h2>
+        <p>We use reasonable technical and organizational measures to protect personal information. Admission to our online game server uses TLS 1.3, and online gameplay traffic between your headset and our server is encrypted with AES-256-GCM. Access to personal information is limited to those who need it to operate Flareline or respond to your requests.</p>
+        <p>Local network matches send gameplay directly between headsets and do not use the encrypted connection to our server. No method of transmission or storage is completely secure. If we become aware of a security incident affecting your personal information, we will investigate and provide any notices required by law.</p>
+      </section>
+
+      <section id="international">
+        <h2>9. International transfers</h2>
+        <p>xKronos is based in the United States. Your information may be processed in the United States and in other countries where our service providers operate, which may have different data protection laws than your country. Where required, we use appropriate safeguards for these transfers.</p>
+      </section>
+
+      <section id="changes">
+        <h2>10. Changes to this policy</h2>
+        <p>We may update this policy when Flareline or our data practices change. We will post the updated policy on this page and change the effective date at the top. If a change is significant, we will provide additional notice where required by law, and we will ask for any new consent required before requesting additional access to your information.</p>
+      </section>
+
+      <section id="contact">
+        <h2>11. Contact us</h2>
+        <div class="contact">
+          <p><strong>Privacy contact for xKronos / xKronosYT</strong></p>
+          <p><a href="mailto:a7kfnq66@mail.grokbot.com">a7kfnq66@mail.grokbot.com</a></p>
+        </div>
+        <p>Email us with any question about this policy or to exercise your privacy rights.</p>
+        <p>Epic Games is a trademark of Epic Games, Inc. Flareline is an independent game by xKronos / xKronosYT.</p>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div>
+          <a class="brand" href="/"><img src="/flareline/store/logo.svg" width="28" height="28" alt=""><span>FLARELINE</span></a>
+          <p>© 2026 xKronos / xKronosYT</p>
+        </div>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/flareline/privacy.html" aria-current="page">Privacy</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

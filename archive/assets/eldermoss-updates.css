@@ -1,5 +1,5 @@
 /* ELDERMOSS — server upgrades section ("What's new").
-   Loaded only by /eldermoss/. Uses the same tokens as eldermoss-DIStXcn6.css. */
+   Loaded only by /archive/eldermoss/. Uses the same tokens as eldermoss-DIStXcn6.css. */
 .updates-grid{display:grid;gap:1.25rem}
 .update-card{border-radius:1.75rem;padding:1.5rem;display:flex;flex-direction:column;overflow:hidden;transition:border-color .3s,transform .3s}
 .update-card:before{content:"";border-radius:inherit;pointer-events:none;background:radial-gradient(22rem 12rem at 0 0,#f7b15514,#0000 70%);position:absolute;inset:0}

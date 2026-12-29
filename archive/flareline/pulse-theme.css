@@ -46,7 +46,7 @@ code { color: var(--mist); }
     radial-gradient(ellipse at 64% 44%, transparent 32%, rgba(13, 9, 33, 0.52) 100%);
 }
 @media (prefers-reduced-motion: reduce) {
-  .hero-backdrop { background: url("/flareline/media/v57-hero-poster.webp") 60% 42% / cover no-repeat; }
+  .hero-backdrop { background: url("/archive/flareline/media/v57-hero-poster.webp") 60% 42% / cover no-repeat; }
 }
 .hero-sound-btn { background: rgba(13, 9, 33, 0.72); border-color: rgba(199, 178, 255, 0.38); color: #efe9ff; }
 .hero-sound-btn:hover { background: rgba(35, 26, 62, 0.92); border-color: rgba(226, 164, 255, 0.7); }

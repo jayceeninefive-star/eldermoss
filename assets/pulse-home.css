@@ -32,14 +32,3 @@
 /* Stack the spotlight title and subtitle (they are inline spans). */
 .spotlight-title, .spotlight-sub { display: block; }
 .spotlight-lockup > span { min-width: 0; }
-
-/* Beta Install shortcut in the studio hero — Pulse palette, Holdfast untouched. */
-.btn-beta-home {
-  border-color: rgba(169, 223, 255, 0.55);
-  color: #f4e7ff;
-  background: rgba(33, 25, 52, 0.82);
-}
-.btn-beta-home:hover, .btn-beta-home:focus-visible {
-  border-color: rgba(226, 164, 255, 0.8);
-  color: #fff;
-}

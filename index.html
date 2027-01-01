@@ -4,191 +4,235 @@
     <meta charset="UTF-8">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Flareline — VR Shooter for Meta Quest 3 / 3S · xKronos</title>
-    <meta name="description" content="Flareline is a fast VR arena shooter for Meta Quest 3 and Quest 3S. Play 3v3 team deathmatch against bots or compete with friends over LAN. Coming Soon.">
+    <title>Flareline — Coming Soon to Meta Quest Store &amp; Epic Games Store · xKronos</title>
+    <meta name="description" content="Something is coming. Flareline, a VR shooter by xKronos, is coming to Meta Quest Store and Epic Games Store. Built for Meta Quest 3 / 3S.">
     <link rel="canonical" href="https://xkronos.co/">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="xKronos">
     <meta property="og:url" content="https://xkronos.co/">
-    <meta property="og:title" content="Flareline — VR Shooter · Coming Soon">
-    <meta property="og:description" content="A fast VR arena shooter for Meta Quest 3 and Quest 3S by xKronos.">
-    <meta property="og:image" content="https://xkronos.co/flareline/store/share.jpg">
-    <meta property="og:image:secure_url" content="https://xkronos.co/flareline/store/share.jpg">
+    <meta property="og:title" content="Flareline — Something Is Coming">
+    <meta property="og:description" content="Coming to Meta Quest Store &amp; Epic Games Store. Built for Meta Quest 3 / 3S.">
+    <meta property="og:image" content="https://xkronos.co/flareline/teaser/share.jpg">
+    <meta property="og:image:secure_url" content="https://xkronos.co/flareline/teaser/share.jpg">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Flareline VR shooter, coming soon">
+    <meta property="og:image:alt" content="Flareline operators facing off, coming soon">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Flareline — VR Shooter · Coming Soon">
-    <meta name="twitter:description" content="A fast VR arena shooter for Meta Quest 3 and Quest 3S by xKronos.">
-    <meta name="twitter:image" content="https://xkronos.co/flareline/store/share.jpg">
+    <meta name="twitter:title" content="Flareline — Something Is Coming">
+    <meta name="twitter:description" content="Coming to Meta Quest Store &amp; Epic Games Store. Built for Meta Quest 3 / 3S.">
+    <meta name="twitter:image" content="https://xkronos.co/flareline/teaser/share.jpg">
     <meta name="referrer" content="strict-origin-when-cross-origin">
-    <meta name="theme-color" content="#100d18">
+    <meta name="theme-color" content="#090616">
     <meta name="color-scheme" content="dark">
-    <link rel="icon" type="image/svg+xml" href="/flareline/store/logo.svg">
-    <link rel="icon" type="image/png" sizes="64x64" href="/flareline/store/favicon-64.png">
-    <link rel="apple-touch-icon" href="/flareline/store/apple-touch-icon.png">
-    <link rel="preload" as="image" href="/flareline/store/lobby.webp">
-    <link rel="stylesheet" href="/flareline/store/store.css?v=1">
-    <script src="/flareline/store/store.js?v=1" defer></script>
+    <link rel="icon" href="/flareline/teaser/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/flareline/teaser/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="/flareline/teaser/favicon-64.png">
+    <link rel="apple-touch-icon" href="/flareline/teaser/apple-touch-icon.png">
+    <link rel="preload" as="font" type="font/woff" href="/flareline/teaser/anton.woff" crossorigin>
+    <link rel="stylesheet" href="/flareline/teaser/teaser.css?v=1">
+    <script src="/flareline/teaser/teaser.js?v=1" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
-    <header class="topbar">
+    <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+    <header class="topbar" id="topbar">
       <div class="wrap topbar-inner">
         <a class="brand" href="/" aria-label="Flareline home">
-          <img src="/flareline/store/logo.svg" width="36" height="36" alt="">
-          <span>FLARELINE</span>
+          <picture>
+            <source type="image/webp" srcset="/flareline/teaser/lockup-532.webp 532w, /flareline/teaser/lockup-1064.webp 1064w" sizes="170px">
+            <img src="/flareline/teaser/lockup-532.png" width="532" height="148" alt="Flareline">
+          </picture>
         </a>
         <nav aria-label="Flareline">
-          <a href="#media">Media</a>
-          <a href="#about">About</a>
-          <a href="#features">Features</a>
-          <a href="#requirements">Requirements</a>
+          <a href="#operators">Operators</a>
+          <a href="#arsenal">Arsenal</a>
+          <a class="nav-cta" href="https://youtube.com/@xkronosyt" rel="noopener">Stay tuned</a>
         </nav>
-        <span class="studio">xKronos</span>
       </div>
     </header>
 
     <main id="main">
-      <section class="hero" aria-labelledby="game-title">
-        <img class="hero-image" src="/flareline/store/lobby.webp" width="1600" height="900" alt="Flareline lobby overlooking a sunset city" fetchpriority="high">
-        <div class="hero-shade"></div>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true">
+          <video class="hero-video" id="hero-video" muted loop playsinline preload="auto" poster="/flareline/teaser/sting-poster.jpg" disablepictureinpicture>
+            <source src="/flareline/teaser/sting.webm" type="video/webm">
+            <source src="/flareline/teaser/sting.mp4" type="video/mp4">
+          </video>
+          <div class="hero-vignette"></div>
+        </div>
         <div class="wrap hero-inner">
-          <div class="hero-content">
-            <div class="hero-label"><span class="pill">Coming Soon</span><span>Meta Quest 3 / 3S</span></div>
-            <div class="title-lockup">
-              <img src="/flareline/store/logo.svg" width="112" height="112" alt="Flareline logo">
-              <h1 id="game-title">FLARELINE</h1>
-            </div>
-            <p class="hero-copy">Enter the arena. A fast VR shooter built for 3v3 team deathmatch, squad battles against bots, and matches with friends on LAN.</p>
-            <a class="hero-link" href="#media">View screenshots <span aria-hidden="true">↓</span></a>
+          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Coming soon</p>
+          <h1 id="hero-title" class="hero-title reveal">Something is coming.</h1>
+          <p class="hero-sub reveal">Gear up.</p>
+          <div class="stores reveal" aria-label="Coming to Meta Quest Store and Epic Games Store">
+            <span class="stores-label">Coming to</span>
+            <span class="store-badge">Meta Quest Store</span>
+            <span class="stores-amp" aria-hidden="true">&amp;</span>
+            <span class="store-badge store-badge-alt">Epic Games Store</span>
+          </div>
+          <p class="built reveal">Built for Meta Quest 3 / 3S</p>
+          <a class="cta reveal" href="https://youtube.com/@xkronosyt" rel="noopener">Stay tuned <span aria-hidden="true">→</span></a>
+        </div>
+        <a class="scroll-cue" href="#line" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      <section class="panel" id="line" aria-labelledby="line-title">
+        <div class="panel-media parallax">
+          <picture>
+            <source type="image/webp" srcset="/flareline/teaser/squad-800.webp 800w, /flareline/teaser/squad-1200.webp 1200w, /flareline/teaser/squad-1672.webp 1672w" sizes="100vw">
+            <img src="/flareline/teaser/squad-1200.jpg" srcset="/flareline/teaser/squad-800.jpg 800w, /flareline/teaser/squad-1200.jpg 1200w, /flareline/teaser/squad-1672.jpg 1672w" sizes="100vw" width="1672" height="941" alt="Flareline operators from two sides facing each other" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="panel-shade"></div>
+        <div class="wrap panel-copy reveal">
+          <h2 id="line-title" class="display">The line is drawn.</h2>
+          <p class="lede">Choose your side.</p>
+        </div>
+      </section>
+
+      <section class="section operators" id="operators" aria-labelledby="ops-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Operators</p>
+            <h2 id="ops-title" class="display">They are ready.</h2>
+          </div>
+          <ul class="ops-row">
+            <li class="op-card reveal" data-tone="violet">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-skull-200.webp 200w, /flareline/teaser/op-skull-300.webp 300w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-skull-300.jpg" srcset="/flareline/teaser/op-skull-200.jpg 200w, /flareline/teaser/op-skull-300.jpg 300w" sizes="(max-width: 700px) 42vw, 180px" width="300" height="665" alt="Purple Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="op-card reveal" data-tone="ice">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-white-200.webp 200w, /flareline/teaser/op-white-295.webp 295w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-white-295.jpg" srcset="/flareline/teaser/op-white-200.jpg 200w, /flareline/teaser/op-white-295.jpg 295w" sizes="(max-width: 700px) 42vw, 180px" width="295" height="665" alt="White and ice-blue Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="op-card reveal" data-tone="pink">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-pink-200.webp 200w, /flareline/teaser/op-pink-295.webp 295w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-pink-295.jpg" srcset="/flareline/teaser/op-pink-200.jpg 200w, /flareline/teaser/op-pink-295.jpg 295w" sizes="(max-width: 700px) 42vw, 180px" width="295" height="665" alt="Pink Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="op-card reveal" data-tone="crimson">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-crimson-200.webp 200w, /flareline/teaser/op-crimson-275.webp 275w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-crimson-275.jpg" srcset="/flareline/teaser/op-crimson-200.jpg 200w, /flareline/teaser/op-crimson-275.jpg 275w" sizes="(max-width: 700px) 42vw, 180px" width="275" height="665" alt="Crimson Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="op-card reveal" data-tone="amber">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-orange-200.webp 200w, /flareline/teaser/op-orange-275.webp 275w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-orange-275.jpg" srcset="/flareline/teaser/op-orange-200.jpg 200w, /flareline/teaser/op-orange-275.jpg 275w" sizes="(max-width: 700px) 42vw, 180px" width="275" height="665" alt="Orange Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="op-card reveal" data-tone="red">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/op-red-200.webp 200w, /flareline/teaser/op-red-300.webp 300w" sizes="(max-width: 700px) 42vw, 180px">
+                <img src="/flareline/teaser/op-red-300.jpg" srcset="/flareline/teaser/op-red-200.jpg 200w, /flareline/teaser/op-red-300.jpg 300w" sizes="(max-width: 700px) 42vw, 180px" width="300" height="665" alt="Red Flareline operator" loading="lazy" decoding="async">
+              </picture>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="poster-band" aria-labelledby="poster-title">
+        <div class="wrap poster-grid">
+          <figure class="poster-frame reveal">
+            <picture>
+              <source type="image/webp" srcset="/flareline/teaser/poster-440.webp 440w, /flareline/teaser/poster-680.webp 680w, /flareline/teaser/poster-1024.webp 1024w" sizes="(max-width: 800px) 86vw, 440px">
+              <img src="/flareline/teaser/poster-680.jpg" srcset="/flareline/teaser/poster-440.jpg 440w, /flareline/teaser/poster-680.jpg 680w, /flareline/teaser/poster-1024.jpg 1024w" sizes="(max-width: 800px) 86vw, 440px" width="1024" height="1536" alt="Flareline key art: three operators above the icebreaker Polaris under the northern lights" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+          <div class="poster-copy reveal">
+            <p class="eyebrow">Flareline</p>
+            <h2 id="poster-title" class="display">Beyond the ice.</h2>
+            <p class="lede">Something is coming.</p>
           </div>
         </div>
       </section>
 
-      <div class="wrap layout">
-        <aside class="sidebar" aria-label="Game details">
-          <div class="availability-card">
-            <div class="product">
-              <img src="/flareline/store/logo.svg" width="64" height="64" alt="">
-              <div>
-                <p class="product-name">Flareline</p>
-                <p class="muted">by xKronos</p>
-              </div>
-            </div>
-            <p class="summary">Join your squad, pick your loadout, and fight across seven Frontier arenas in virtual reality.</p>
-            <div class="price-row"><span>Availability</span><strong>Coming Soon</strong></div>
-            <button class="unavailable" type="button" disabled>Coming Soon</button>
-            <p class="wishlist">Wishlist — coming soon</p>
-            <dl class="facts">
-              <div><dt>Platform</dt><dd>Meta Quest 3 / 3S</dd></div>
-              <div><dt>Release</dt><dd>Coming Soon</dd></div>
-              <div><dt>Developer</dt><dd>xKronos</dd></div>
-              <div><dt>Publisher</dt><dd>xKronosYT</dd></div>
-            </dl>
+      <section class="section arsenal" id="arsenal" aria-labelledby="arsenal-title">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <p class="eyebrow">Arsenal</p>
+            <h2 id="arsenal-title" class="display">Armed for it.</h2>
           </div>
-
-          <div class="side-section">
-            <h2>Genre &amp; modes</h2>
-            <ul class="tags">
-              <li>VR shooter</li>
-              <li>Meta Quest 3/3S</li>
-              <li>3v3 team deathmatch vs bots</li>
-              <li>LAN</li>
-            </ul>
-          </div>
-        </aside>
-
-        <div class="content">
-          <section id="media" class="section media" aria-labelledby="media-title">
-            <div class="section-heading">
-              <h2 id="media-title">Screenshots</h2>
-              <div class="carousel-controls">
-                <span id="gallery-count" aria-live="polite">1 / 6</span>
-                <button type="button" id="prev" class="arrow" aria-label="Previous screenshot">←</button>
-                <button type="button" id="next" class="arrow" aria-label="Next screenshot">→</button>
-              </div>
-            </div>
-            <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Flareline screenshots" tabindex="0">
-              <figure>
-                <div class="gallery-main">
-                  <img id="gallery-image" src="/flareline/store/lobby.webp" width="1600" height="900" alt="Flareline lobby with an operator at sunset">
-                </div>
-                <figcaption id="gallery-caption">Command Hub lobby</figcaption>
-              </figure>
-              <div class="thumbs">
-            <button class="thumb" type="button" aria-label="Show screenshot 1: Command Hub lobby" aria-pressed="true" data-index="0" data-full="/flareline/store/lobby.webp" data-alt="Flareline lobby with an operator at sunset" data-caption="Command Hub lobby" data-width="1600" data-height="900">
-              <img src="/flareline/store/lobby-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-            <button class="thumb" type="button" aria-label="Show screenshot 2: Firefight in Depot" aria-pressed="false" data-index="1" data-full="/flareline/store/depot.webp" data-alt="First-person encounter in the Depot arena" data-caption="Firefight in Depot" data-width="960" data-height="540">
-              <img src="/flareline/store/depot-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-            <button class="thumb" type="button" aria-label="Show screenshot 3: Firefight in Bazaar" aria-pressed="false" data-index="2" data-full="/flareline/store/bazaar.webp" data-alt="Firing a rifle during a match in the Bazaar arena" data-caption="Firefight in Bazaar" data-width="1600" data-height="900">
-              <img src="/flareline/store/bazaar-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-            <button class="thumb" type="button" aria-label="Show screenshot 4: Aiming with a red dot" aria-pressed="false" data-index="3" data-full="/flareline/store/aim.webp" data-alt="Aiming through a red dot sight" data-caption="Aiming with a red dot" data-width="960" data-height="540">
-              <img src="/flareline/store/aim-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-            <button class="thumb" type="button" aria-label="Show screenshot 5: Scaffold arena" aria-pressed="false" data-index="4" data-full="/flareline/store/scaffold.webp" data-alt="Overview of the Scaffold arena" data-caption="Scaffold arena" data-width="1600" data-height="900">
-              <img src="/flareline/store/scaffold-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-            <button class="thumb" type="button" aria-label="Show screenshot 6: Choosing a playlist" aria-pressed="false" data-index="5" data-full="/flareline/store/playlists.webp" data-alt="Choosing a playlist in the Flareline lobby" data-caption="Choosing a playlist" data-width="960" data-height="540">
-              <img src="/flareline/store/playlists-thumb.webp" width="320" height="180" alt="" loading="lazy">
-            </button>
-              </div>
-            </div>
-          </section>
-
-          <section id="about" class="section" aria-labelledby="about-title">
-            <h2 id="about-title">About the game</h2>
-            <p>Flareline is a virtual reality arena shooter for Meta Quest 3 and Meta Quest 3S. Step into an operator’s boots, line up your sights, and work with your team to win the match.</p>
-            <p>Take on bots in 3v3 team deathmatch, invite friends to a local network match, or warm up at Practice Range 37. Seven Frontier arenas give every round a different battlefield: Orbit, Junction, Bazaar, Timber, Drill, Depot, and Scaffold.</p>
-          </section>
-
-          <section id="features" class="section" aria-labelledby="features-title">
-            <h2 id="features-title">Features</h2>
-            <div class="features">
-              <article><span class="feature-mark" aria-hidden="true">01</span><h3>3v3 squad battles</h3><p>Fight alongside two teammates against an opposing team of bots.</p></article>
-              <article><span class="feature-mark" aria-hidden="true">02</span><h3>Direct VR aiming</h3><p>Raise your weapon with both hands and aim through a red dot sight.</p></article>
-              <article><span class="feature-mark" aria-hidden="true">03</span><h3>Play over LAN</h3><p>Set up a local match and play with friends on the same network.</p></article>
-              <article><span class="feature-mark" aria-hidden="true">04</span><h3>Move through the arena</h3><p>Sprint, slide, jump, and crouch behind cover between firefights.</p></article>
-              <article><span class="feature-mark" aria-hidden="true">05</span><h3>Seven Frontier arenas</h3><p>Learn each map’s lanes and cover, then practice in Range 37.</p></article>
-              <article><span class="feature-mark" aria-hidden="true">06</span><h3>Make it your loadout</h3><p>Choose your operator and class, and customize your weapon finishes.</p></article>
-            </div>
-          </section>
-
-          <section id="requirements" class="section" aria-labelledby="requirements-title">
-            <h2 id="requirements-title">Platform &amp; requirements</h2>
-            <div class="requirements">
-              <dl>
-                <div><dt>Supported headsets</dt><dd>Meta Quest 3 / Meta Quest 3S</dd></div>
-                <div><dt>Operating system</dt><dd>Meta Horizon OS</dd></div>
-                <div><dt>Controls</dt><dd>Meta Quest Touch Plus controllers</dd></div>
-                <div><dt>Display</dt><dd>90 Hz / 120 Hz</dd></div>
-              </dl>
-            </div>
-          </section>
-
-          <section class="section developer" aria-labelledby="developer-title">
-            <h2 id="developer-title">Developer &amp; publisher</h2>
-            <div class="dev-grid">
-              <div><span class="muted">Developer</span><strong>xKronos</strong></div>
-              <div><span class="muted">Publisher</span><strong>xKronosYT</strong></div>
-            </div>
-          </section>
+          <ul class="gun-grid">
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-galaxy-420.webp 420w, /flareline/teaser/gun-galaxy-660.webp 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-galaxy-660.jpg" srcset="/flareline/teaser/gun-galaxy-420.jpg 420w, /flareline/teaser/gun-galaxy-660.jpg 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="660" height="385" alt="Flareline weapon with a violet galaxy finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-magma-420.webp 420w, /flareline/teaser/gun-magma-650.webp 650w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-magma-650.jpg" srcset="/flareline/teaser/gun-magma-420.jpg 420w, /flareline/teaser/gun-magma-650.jpg 650w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="650" height="300" alt="Flareline weapon with a molten magma finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-glacier-420.webp 420w, /flareline/teaser/gun-glacier-650.webp 650w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-glacier-650.jpg" srcset="/flareline/teaser/gun-glacier-420.jpg 420w, /flareline/teaser/gun-glacier-650.jpg 650w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="650" height="300" alt="Flareline weapon with an ice-blue glacier finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-chrome-420.webp 420w, /flareline/teaser/gun-chrome-660.webp 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-chrome-660.jpg" srcset="/flareline/teaser/gun-chrome-420.jpg 420w, /flareline/teaser/gun-chrome-660.jpg 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="660" height="385" alt="Flareline weapon with a chrome finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-blossom-420.webp 420w, /flareline/teaser/gun-blossom-660.webp 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-blossom-660.jpg" srcset="/flareline/teaser/gun-blossom-420.jpg 420w, /flareline/teaser/gun-blossom-660.jpg 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="660" height="397" alt="Flareline weapon with a cherry blossom finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+            <li class="gun-card reveal">
+              <picture>
+                <source type="image/webp" srcset="/flareline/teaser/gun-koi-420.webp 420w, /flareline/teaser/gun-koi-660.webp 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px">
+                <img src="/flareline/teaser/gun-koi-660.jpg" srcset="/flareline/teaser/gun-koi-420.jpg 420w, /flareline/teaser/gun-koi-660.jpg 660w" sizes="(max-width: 700px) 90vw, (max-width: 1000px) 44vw, 360px" width="660" height="397" alt="Flareline weapon with a koi finish" loading="lazy" decoding="async">
+              </picture>
+            </li>
+          </ul>
         </div>
-      </div>
+      </section>
+
+      <section class="panel panel-final" aria-labelledby="final-title">
+        <div class="panel-media parallax">
+          <picture>
+            <source type="image/webp" srcset="/flareline/teaser/operator-800.webp 800w, /flareline/teaser/operator-1200.webp 1200w, /flareline/teaser/operator-1672.webp 1672w" sizes="100vw">
+            <img src="/flareline/teaser/operator-1200.jpg" srcset="/flareline/teaser/operator-800.jpg 800w, /flareline/teaser/operator-1200.jpg 1200w, /flareline/teaser/operator-1672.jpg 1672w" sizes="100vw" width="1672" height="941" alt="Purple Flareline operator aiming a galaxy-finish weapon" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="panel-shade panel-shade-final"></div>
+        <div class="wrap panel-copy panel-copy-final reveal">
+          <h2 id="final-title" class="display">Gear up.</h2>
+          <div class="stores">
+            <span class="stores-label">Coming to</span>
+            <span class="store-badge">Meta Quest Store</span>
+            <span class="stores-amp" aria-hidden="true">&amp;</span>
+            <span class="store-badge store-badge-alt">Epic Games Store</span>
+          </div>
+          <a class="cta" href="https://youtube.com/@xkronosyt" rel="noopener">Stay tuned <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
     </main>
 
     <footer class="footer">
       <div class="wrap footer-inner">
-        <div>
-          <a class="brand small" href="/"><img src="/flareline/store/logo.svg" width="28" height="28" alt=""><span>FLARELINE</span></a>
-          <p>© 2026 xKronos / xKronosYT</p>
-        </div>
-        <p class="eos">Online services powered by Epic Online Services</p>
+        <a class="brand small" href="/" aria-label="Flareline home">
+          <picture>
+            <source type="image/webp" srcset="/flareline/teaser/lockup-532.webp">
+            <img src="/flareline/teaser/lockup-532.png" width="532" height="148" alt="Flareline" loading="lazy">
+          </picture>
+        </a>
+        <p>© 2027 xKronos / xKronosYT</p>
         <a class="privacy" href="/flareline/privacy.html">Privacy</a>
       </div>
     </footer>

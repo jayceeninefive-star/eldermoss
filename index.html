@@ -31,8 +31,8 @@
     <link rel="icon" type="image/png" sizes="64x64" href="/flareline/teaser/favicon-64.png">
     <link rel="apple-touch-icon" href="/flareline/teaser/apple-touch-icon.png">
     <link rel="preload" as="font" type="font/woff" href="/flareline/teaser/anton.woff" crossorigin>
-    <link rel="stylesheet" href="/flareline/teaser/teaser.css?v=1">
-    <script src="/flareline/teaser/teaser.js?v=1" defer></script>
+    <link rel="stylesheet" href="/flareline/teaser/teaser.css?v=2">
+    <script src="/flareline/teaser/teaser.js?v=2" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -57,13 +57,15 @@
     <main id="main">
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-media" aria-hidden="true">
-          <video class="hero-video" id="hero-video" muted loop playsinline preload="auto" poster="/flareline/teaser/sting-poster.jpg" disablepictureinpicture>
-            <source src="/flareline/teaser/sting.webm" type="video/webm">
-            <source src="/flareline/teaser/sting.mp4" type="video/mp4">
-          </video>
           <div class="hero-vignette"></div>
         </div>
         <div class="wrap hero-inner">
+          <div class="hero-logo" aria-hidden="true">
+            <video class="hero-video" id="hero-video" muted loop playsinline preload="auto" poster="/flareline/teaser/sting-poster.jpg" disablepictureinpicture>
+              <source src="/flareline/teaser/sting.webm" type="video/webm">
+              <source src="/flareline/teaser/sting.mp4" type="video/mp4">
+            </video>
+          </div>
           <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>Coming soon</p>
           <h1 id="hero-title" class="hero-title reveal">Something is coming.</h1>
           <p class="hero-sub reveal">Gear up.</p>
@@ -75,8 +77,8 @@
           </div>
           <p class="built reveal">Built for Meta Quest 3 / 3S</p>
           <a class="cta reveal" href="https://youtube.com/@xkronosyt" rel="noopener">Stay tuned <span aria-hidden="true">→</span></a>
+          <a class="scroll-cue" href="#line" aria-label="Scroll down"><span></span></a>
         </div>
-        <a class="scroll-cue" href="#line" aria-label="Scroll down"><span></span></a>
       </section>
 
       <section class="panel" id="line" aria-labelledby="line-title">
